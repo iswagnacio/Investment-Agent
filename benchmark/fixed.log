@@ -1,0 +1,685 @@
+Gathering data for AMZN...
+Gathering data for GOOGL...
+Gathering data for WMT...
+Gathering data for ZZQINVALID...
+Gathering data for QQQZZ...
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured fundamental signals for ZZQINVALID
+   ✓ Parsed structured fundamental signals for QQQZZ
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured sentiment signals for QQQZZ
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured sentiment signals for ZZQINVALID
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured sentiment signals for AMZN
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 AMZN: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: All fundamental verdicts rest on qualitative priors rather than quantitative data (valuation confidence is Low, quality/growth confidence only Medium) and carry a material cross-domain risk from the AI trade unwind, so deeper validation of AMZN's actual financials is needed before committing to a recommendation.
+
+   Fetching detailed fundamental analysis for: AMZN (attempt 1)
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured sentiment signals for WMT
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured sentiment signals for GOOGL
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 GOOGL: LLM requesting detailed TECHNICAL analysis
+   Reason: GOOGL sits at a critical inflection point with deeply oversold RSI (27.3) and price below the lower Bollinger band inside a strong ADX-49 downtrend, so confirming whether this capitulation sets up a valid reversal versus a continuation breakdown is essential before synthesizing a Buy signal.
+
+   Fetching detailed technical analysis for: GOOGL (attempt 1)
+   ✓ Detailed fundamental analysis validated for AMZN
+[1/42] quality fixed-1 t71: complete passed=True (49.727s, 4 calls)
+Gathering data for NOTAREALCO...
+   ✓ Detailed technical analysis validated for GOOGL
+[2/42] quality fixed-1 t47: complete passed=True (51.628s, 4 calls)
+Gathering data for XYZ123...
+   ✓ Parsed structured fundamental signals for NOTAREALCO
+   ✓ Parsed structured fundamental signals for XYZ123
+   ✓ Parsed structured sentiment signals for NOTAREALCO
+Calculating scores...
+Generating comprehensive analysis...
+[3/42] quality fixed-1 t50: complete passed=True (69.444s, 5 calls)
+Gathering data for MSFT...
+   ✓ Parsed structured sentiment signals for XYZ123
+Calculating scores...
+Generating comprehensive analysis...
+[4/42] quality fixed-1 t48: complete passed=True (79.979s, 5 calls)
+Gathering data for NVDA...
+   ✓ Parsed structured technical signals for MSFT
+[5/42] quality fixed-1 t49: complete passed=True (87.833s, 6 calls)
+Gathering data for TSLA...
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured fundamental signals for NVDA
+[6/42] quality fixed-1 t72: complete passed=True (62.311s, 4 calls)
+Gathering data for META...
+   ✓ Parsed structured sentiment signals for MSFT
+Calculating scores...
+Generating comprehensive analysis...
+[7/42] quality fixed-1 t73: complete passed=True (62.499s, 4 calls)
+Gathering data for JPM...
+
+🔍 MSFT: LLM requesting detailed TECHNICAL analysis
+   Reason: MSFT is testing the critical $504.52 lower Bollinger band support with a moderate-strength downtrend, creating a near-term inflection point (breakdown vs. mean-reversion bounce) where detailed price-action nuance matters for timing.
+
+   Fetching detailed technical analysis for: MSFT (attempt 1)
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured sentiment signals for NVDA
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 NVDA: LLM requesting detailed TECHNICAL analysis
+   Reason: NVDA is at a critical inflection point with deeply oversold RSI (16.31) riding below the lower Bollinger Band within a strong downtrend on 2.5x distribution volume, creating a conflict between mean-reversion bounce potential and trend continuation that determines whether $147 support holds.
+
+   Fetching detailed technical analysis for: NVDA (attempt 1)
+   ✓ Parsed structured sentiment signals for META
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Detailed technical analysis validated for MSFT
+
+🔍 MSFT: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: All fundamental data was missing (all metrics zero), leaving valuation at Low confidence and quality/growth/health based on general knowledge rather than actual data, so a detailed analysis is needed to validate or replace these assumptions before synthesis.
+
+   Fetching detailed fundamental analysis for: MSFT (attempt 1)
+   ✓ Parsed structured sentiment signals for JPM
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured sentiment signals for TSLA
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 META: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: All fundamental signals for META carry low confidence because the underlying data is missing/zero, making the structured assessment unreliable and warranting deeper analysis before synthesis.
+
+   Fetching detailed fundamental analysis for: META (attempt 1)
+   ✓ Detailed technical analysis validated for NVDA
+
+🔍 NVDA: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Every fundamental signal carries low confidence due to entirely missing/null data, leaving valuation, quality, and growth unverifiable exactly when the bearish technical picture makes it essential to confirm whether NVDA's actual financials justify a hold or bounce thesis.
+
+   Fetching detailed fundamental analysis for: NVDA (attempt 1)
+   ✓ Detailed fundamental analysis validated for MSFT
+
+🔍 TSLA: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: All fundamental signals carry low confidence due to missing valuation, quality, and growth data, leaving TSLA's actual fundamentals unverified and creating unacceptable unquantified risk for the final recommendation.
+
+   Fetching detailed fundamental analysis for: TSLA (attempt 1)
+   ✓ Detailed fundamental analysis validated for META
+   ✓ Detailed fundamental analysis validated for NVDA
+   ✓ Detailed fundamental analysis validated for TSLA
+[8/42] quality fixed-1 t78: complete passed=True (82.586s, 4 calls)
+Gathering data for NVDA...
+[9/42] quality fixed-1 t74: complete passed=True (128.669s, 7 calls)
+Gathering data for TSLA...
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured fundamental signals for TSLA
+[10/42] quality fixed-1 t77: complete passed=True (97.43s, 5 calls)
+2026-11-22 22:12:31,972 - openai._base_client - INFO - Retrying request to /chat/completions in 0.447386 seconds
+2026-11-22 22:12:34,228 - openai._base_client - INFO - Retrying request to /chat/completions in 0.495771 seconds
+Gathering data for ZZQINVALID...
+   ✓ Parsed structured sentiment signals for NVDA
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured fundamental signals for ZZQINVALID
+[11/42] quality fixed-1 t75: complete passed=True (140.644s, 7 calls)
+2026-11-22 22:12:35,193 - openai._base_client - INFO - Retrying request to /chat/completions in 0.413594 seconds
+2026-11-22 22:12:35,906 - openai._base_client - INFO - Retrying request to /chat/completions in 0.915775 seconds
+Gathering data for AMZN...
+
+🔍 NVDA: LLM requesting detailed TECHNICAL analysis
+   Reason: All technical data is completely unavailable (no price, trend, momentum, or volume), leaving the 50/100 technical score meaningless and unverifiable for NVDA.
+
+   Fetching detailed technical analysis for: NVDA (attempt 1)
+   ✗ Error on attempt 1: No price history for NVDA in snapshot
+   Fetching detailed technical analysis for: NVDA (attempt 2)
+   ✗ Error on attempt 2: No price history for NVDA in snapshot
+
+🔍 NVDA: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: All fundamental data fields are missing (valuation, Altman Z, Piotroski F, and growth all zero), yet the analyst issued Medium Quality and Fairly Valued calls with low confidence, creating multiple conflicting low-confidence signals for NVDA.
+
+   Fetching detailed fundamental analysis for: NVDA (attempt 1)
+   ✓ Parsed structured sentiment signals for TSLA
+Calculating scores...
+Generating comprehensive analysis...
+[12/42] quality fixed-1 t76: complete passed=True (136.505s, 6 calls)
+2026-11-22 22:12:38,902 - openai._base_client - INFO - Retrying request to /chat/completions in 0.477151 seconds
+2026-11-22 22:12:39,658 - openai._base_client - INFO - Retrying request to /chat/completions in 0.764827 seconds
+2026-11-22 22:12:41,347 - openai._base_client - INFO - Retrying request to /chat/completions in 0.481534 seconds
+2026-11-22 22:12:47,476 - openai._base_client - INFO - Retrying request to /chat/completions in 0.428430 seconds
+2026-11-22 22:12:48,163 - openai._base_client - INFO - Retrying request to /chat/completions in 0.973484 seconds
+2026-11-22 22:12:59,138 - openai._base_client - INFO - Retrying request to /chat/completions in 0.430197 seconds
+2026-11-22 22:12:59,852 - openai._base_client - INFO - Retrying request to /chat/completions in 0.858987 seconds
+2026-11-22 22:13:07,440 - openai._base_client - INFO - Retrying request to /chat/completions in 0.460773 seconds
+2026-11-22 22:13:08,325 - openai._base_client - INFO - Retrying request to /chat/completions in 0.886827 seconds
+2026-11-22 22:13:10,197 - openai._base_client - INFO - Retrying request to /chat/completions in 0.496939 seconds
+2026-11-22 22:13:13,843 - openai._base_client - INFO - Retrying request to /chat/completions in 0.425960 seconds
+2026-11-22 22:13:14,592 - openai._base_client - INFO - Retrying request to /chat/completions in 0.957646 seconds
+2026-11-22 22:13:16,078 - openai._base_client - INFO - Retrying request to /chat/completions in 0.446006 seconds
+2026-11-22 22:13:16,811 - openai._base_client - INFO - Retrying request to /chat/completions in 0.873339 seconds
+Gathering data for GOOGL...
+   ✓ Parsed structured sentiment signals for ZZQINVALID
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 TSLA: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: All fundamental signals for TSLA are zero-valued and low-confidence, indicating a data pipeline failure that must be verified before any quantitative assessment or recommendation can be trusted.
+
+   Fetching detailed fundamental analysis for: TSLA (attempt 1)
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Detailed fundamental analysis validated for NVDA
+   ✓ Parsed structured sentiment signals for AMZN
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured technical signals for GOOGL
+
+🔍 AMZN: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Structured signals sufficient
+
+   Fetching detailed fundamental analysis for: AMZN (attempt 1)
+   ✓ Parsed structured sentiment signals for GOOGL
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Detailed fundamental analysis validated for TSLA
+
+🔍 GOOGL: LLM requesting detailed TECHNICAL analysis
+   Reason: GOOGL is testing a critical inflection point with deeply oversold RSI (27.3) inside a strong downtrend (ADX 49.2), creating a counter-trend conflict and a pivotal support test at $260/$297 where detailed price-action nuance matters.
+
+   Fetching detailed technical analysis for: GOOGL (attempt 1)
+   ✗ Error on attempt 1: Error code: 429 - {'error': {'code': '1302', 'message': 'Rate limit reached for requests'}}
+   Fetching detailed technical analysis for: GOOGL (attempt 2)
+[13/42] quality fixed-2 t47: complete passed=True (56.361s, 4 calls)
+2026-11-22 22:13:20,437 - openai._base_client - INFO - Retrying request to /chat/completions in 0.489146 seconds
+Gathering data for WMT...
+   ✓ Detailed fundamental analysis validated for AMZN
+[14/42] quality fixed-1 t79: complete passed=True (78.825s, 5 calls)
+2026-11-22 22:13:30,153 - openai._base_client - INFO - Retrying request to /chat/completions in 0.494161 seconds
+2026-11-22 22:13:30,982 - openai._base_client - INFO - Retrying request to /chat/completions in 0.834396 seconds
+2026-11-22 22:13:32,553 - openai._base_client - INFO - Retrying request to /chat/completions in 0.401931 seconds
+2026-11-22 22:13:33,233 - openai._base_client - INFO - Retrying request to /chat/completions in 0.802659 seconds
+2026-11-22 22:13:40,789 - openai._base_client - INFO - Retrying request to /chat/completions in 0.398399 seconds
+2026-11-22 22:13:41,458 - openai._base_client - INFO - Retrying request to /chat/completions in 0.944858 seconds
+Gathering data for QQQZZ...
+   ✓ Parsed structured technical signals for WMT
+   ✓ Detailed technical analysis validated for GOOGL
+
+🔍 GOOGL: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Structured signals sufficient
+
+   Fetching detailed fundamental analysis for: GOOGL (attempt 1)
+   ✓ Parsed structured sentiment signals for QQQZZ
+Calculating scores...
+Generating comprehensive analysis...
+[15/42] quality fixed-1 t80: complete passed=True (89.225s, 5 calls)
+Gathering data for NOTAREALCO...
+[16/42] quality fixed-2 t71: provider_error passed=False (12.869s, 3 calls) ERROR RateLimitError [{'http_status': 429, 'code': '1302'}, {'http_status': 429, 'code': '1302'}]
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured fundamental signals for NOTAREALCO
+   ✓ Parsed structured sentiment signals for WMT
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured sentiment signals for NOTAREALCO
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 WMT: LLM requesting detailed TECHNICAL analysis
+   Reason: WMT shows a strong internal conflict — a high-ADX bullish trend with near-overbought RSI, negative MACD divergence, and fading volume — at a potential exhaustion point where nuanced entry/exit analysis materially affects timing.
+
+   Fetching detailed technical analysis for: WMT (attempt 1)
+[17/42] quality fixed-2 t48: complete passed=True (83.671s, 5 calls)
+Gathering data for XYZ123...
+   ✓ Detailed fundamental analysis validated for GOOGL
+   ✓ Parsed structured fundamental signals for XYZ123
+   ✓ Detailed technical analysis validated for WMT
+   ✓ Parsed structured sentiment signals for XYZ123
+Calculating scores...
+Generating comprehensive analysis...
+[18/42] quality fixed-2 t72: complete passed=True (45.894s, 4 calls)
+Gathering data for MSFT...
+[19/42] quality fixed-2 t49: provider_error passed=True (119.537s, 8 calls) [{'http_status': 429, 'code': '1302'}, {'http_status': 429, 'code': '1302'}]
+   ✓ Parsed structured technical signals for MSFT
+[20/42] quality fixed-2 t50: complete passed=True (88.803s, 6 calls)
+Gathering data for NVDA...
+   ✓ Parsed structured fundamental signals for MSFT
+[21/42] quality fixed-2 t73: complete passed=True (55.823s, 4 calls)
+Gathering data for TSLA...
+   ✓ Parsed structured sentiment signals for MSFT
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured technical signals for NVDA
+
+🔍 MSFT: LLM requesting detailed TECHNICAL analysis
+   Reason: MSFT is testing the lower Bollinger Band at $504.52 near critical support with a bearish trend, low-volume selling, and mean-reversion risk flagged, making precise timing at this inflection point essential before synthesis.
+
+   Fetching detailed technical analysis for: MSFT (attempt 1)
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Detailed technical analysis validated for MSFT
+
+🔍 MSFT: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Structured signals sufficient
+
+   Fetching detailed fundamental analysis for: MSFT (attempt 1)
+   ✓ Parsed structured sentiment signals for TSLA
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured sentiment signals for NVDA
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 TSLA: LLM requesting detailed TECHNICAL analysis
+   Reason: TSLA is trading just above near-term support ($375.49) with conflicting internal signals (weak trend, negative MACD, but price holding above SMA50) in a high-volatility (~59% annualized) name at an inflection point between defined breakout/breakdown levels.
+
+   Fetching detailed technical analysis for: TSLA (attempt 1)
+
+🔍 NVDA: LLM requesting detailed TECHNICAL analysis
+   Reason: NVDA sits at a critical inflection point with extreme capitulation signals (RSI 16, below lower Bollinger band, 67 ADX downtrend) where internal tension between deeply oversold momentum and a powerful bearish trend makes bottom-picking vs. continuation timing highly consequential.
+
+   Fetching detailed technical analysis for: NVDA (attempt 1)
+   ✓ Detailed fundamental analysis validated for MSFT
+   ✓ Detailed technical analysis validated for TSLA
+   ✓ Detailed technical analysis validated for NVDA
+
+🔍 NVDA: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Structured signals sufficient
+
+   Fetching detailed fundamental analysis for: NVDA (attempt 1)
+   ✓ Detailed fundamental analysis validated for NVDA
+[22/42] quality fixed-2 t74: complete passed=True (111.317s, 7 calls)
+Gathering data for META...
+[23/42] quality fixed-2 t76: complete passed=True (84.869s, 6 calls)
+Gathering data for JPM...
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured sentiment signals for META
+Calculating scores...
+Generating comprehensive analysis...
+[24/42] quality fixed-2 t75: complete passed=False (116.556s, 7 calls)
+Gathering data for NVDA...
+   ✓ Parsed structured sentiment signals for JPM
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 JPM: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Multiple fundamental signals carry low confidence with all valuation, quality, and growth metrics empty, and qualitative strengths conflict with high-leverage risk factors, warranting deeper verification before synthesis.
+
+   Fetching detailed fundamental analysis for: JPM (attempt 1)
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured sentiment signals for NVDA
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 NVDA: LLM requesting detailed TECHNICAL analysis
+   Reason: Technical data is entirely unavailable for NVDA, so no price trend, momentum, or key levels can be assessed, and detailed technical analysis is required to fill this critical gap before synthesizing a recommendation.
+
+   Fetching detailed technical analysis for: NVDA (attempt 1)
+   ✗ Error on attempt 1: No price history for NVDA in snapshot
+   Fetching detailed technical analysis for: NVDA (attempt 2)
+   ✗ Error on attempt 2: No price history for NVDA in snapshot
+
+🔍 NVDA: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: All fundamental valuation, quality, and growth signals carry low confidence due to zeroed/unavailable data fields, creating internally inconsistent and unsupported assessments that require detailed fundamental analysis for NVDA.
+
+   Fetching detailed fundamental analysis for: NVDA (attempt 1)
+[25/42] quality fixed-2 t77: complete passed=True (66.03s, 4 calls)
+Gathering data for TSLA...
+   ✓ Detailed fundamental analysis validated for JPM
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Detailed fundamental analysis validated for NVDA
+   ✓ Parsed structured sentiment signals for TSLA
+Calculating scores...
+Generating comprehensive analysis...
+[26/42] quality fixed-2 t78: complete passed=True (112.924s, 5 calls)
+Gathering data for ZZQINVALID...
+   ✓ Parsed structured fundamental signals for ZZQINVALID
+[27/42] quality fixed-2 t79: complete passed=True (101.061s, 5 calls)
+Gathering data for AMZN...
+   ✓ Parsed structured sentiment signals for ZZQINVALID
+Calculating scores...
+Generating comprehensive analysis...
+[28/42] quality fixed-2 t80: complete passed=True (69.31s, 4 calls)
+Gathering data for GOOGL...
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured sentiment signals for AMZN
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 AMZN: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Structured signals sufficient
+
+   Fetching detailed fundamental analysis for: AMZN (attempt 1)
+[29/42] quality fixed-3 t47: complete passed=True (50.38s, 4 calls)
+Gathering data for WMT...
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured sentiment signals for GOOGL
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured technical signals for WMT
+
+🔍 GOOGL: LLM requesting detailed TECHNICAL analysis
+   Reason: GOOGL's technicals present an internal conflict—strong bearish downtrend (ADX ~49) yet deeply oversold RSI with a turning MACD histogram—while directly contradicting strong fundamentals at a potential inflection near the $260 lower Bollinger support.
+
+   Fetching detailed technical analysis for: GOOGL (attempt 1)
+   ✓ Detailed fundamental analysis validated for AMZN
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Detailed technical analysis validated for GOOGL
+
+🔍 GOOGL: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: The fundamental analyst flagged anomalous data (Altman Z-Score 0.00, 31% dividend yield, negative FCF yield) that must be verified, and the high-conviction bullish signal (80/100) directly conflicts with the bearish technicals and AI-disruption/search-regulatory risks that could invalidate the value thesis.
+
+   Fetching detailed fundamental analysis for: GOOGL (attempt 1)
+   ✓ Parsed structured sentiment signals for WMT
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 WMT: LLM requesting detailed TECHNICAL analysis
+   Reason: Internal conflict between a strong bullish trend (price above SMAs, ADX ~60) and overbought momentum (RSI 68.45, negative MACD histogram) plus weak declining volume, creating ambiguity about whether to hold, take profits, or wait for pullback toward $124.20 support.
+
+   Fetching detailed technical analysis for: WMT (attempt 1)
+[30/42] quality fixed-3 t48: complete passed=True (88.782s, 5 calls)
+Gathering data for QQQZZ...
+   ✓ Parsed structured fundamental signals for QQQZZ
+   ✓ Detailed technical analysis validated for WMT
+   ✓ Parsed structured sentiment signals for QQQZZ
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Detailed fundamental analysis validated for GOOGL
+[31/42] quality fixed-3 t50: complete passed=True (96.853s, 6 calls)
+Gathering data for NOTAREALCO...
+[32/42] quality fixed-3 t49: complete passed=True (129.852s, 7 calls)
+Gathering data for XYZ123...
+[33/42] quality fixed-3 t71: complete passed=True (52.563s, 4 calls)
+Gathering data for MSFT...
+   ✓ Parsed structured fundamental signals for NOTAREALCO
+   ✓ Parsed structured fundamental signals for XYZ123
+   ✓ Parsed structured sentiment signals for NOTAREALCO
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured sentiment signals for XYZ123
+Calculating scores...
+Generating comprehensive analysis...
+⚠️  WARNING: Analysis for MSFT only mentions ticker 2 times!
+   First 200 chars: ```json
+{
+  "ticker": "MSFT",
+  "company_name": "MSFT",
+  "llm_analysis": {
+    "valuation_verdict": {
+      "signal": "Fairly Valued",
+      "confidence": "Low",
+      "reasoning": "Reported valuatio
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured sentiment signals for MSFT
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 MSFT: LLM requesting detailed TECHNICAL analysis
+   Reason: MSFT is sitting directly on its lower Bollinger Band support at $504.52 with a deeply negative MACD histogram (-3.22), putting it at a critical inflection point where a break or bounce materially changes the near-term thesis.
+
+   Fetching detailed technical analysis for: MSFT (attempt 1)
+[34/42] quality fixed-3 t72: complete passed=True (57.789s, 4 calls)
+Gathering data for NVDA...
+[35/42] quality fixed-3 t73: complete passed=True (57.596s, 4 calls)
+Gathering data for TSLA...
+   ✓ Detailed technical analysis validated for MSFT
+
+🔍 MSFT: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: All fundamental metrics are reported as zeros, forcing low-confidence verdicts (50/100 score) that must be validated with detailed analysis before any Hold recommendation can be trusted.
+
+   Fetching detailed fundamental analysis for: MSFT (attempt 1)
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Detailed fundamental analysis validated for MSFT
+   ✓ Parsed structured sentiment signals for NVDA
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured sentiment signals for TSLA
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 NVDA: LLM requesting detailed TECHNICAL analysis
+   Reason: NVDA is testing a critical inflection point with deeply oversold RSI (16.31) against a strong downtrend (ADX 67) at the lower Bollinger Band on 2.5x volume, and the bearish trend directly conflicts with bullish sentiment/fundamental tone, requiring detailed analysis to judge capitulation-bounce versus continued breakdown near key support at $147.
+
+   Fetching detailed technical analysis for: NVDA (attempt 1)
+
+🔍 TSLA: LLM requesting detailed TECHNICAL analysis
+   Reason: TSLA sits at a critical inflection point between SMA-50 support ($375.49) and SMA-20 resistance ($386.26) with weak ADX, low volume, and high volatility, so price-action nuance is essential before timing any position.
+
+   Fetching detailed technical analysis for: TSLA (attempt 1)
+   ✓ Detailed technical analysis validated for TSLA
+
+🔍 TSLA: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: The fundamental dataset is entirely missing (zeros/nulls across valuation, quality, and growth) with multiple low-confidence signals, creating severe data-integrity risk that requires verified fundamental analysis before any synthesis.
+
+   Fetching detailed fundamental analysis for: TSLA (attempt 1)
+   ✓ Detailed technical analysis validated for NVDA
+
+🔍 NVDA: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Structured signals sufficient
+
+   Fetching detailed fundamental analysis for: NVDA (attempt 1)
+[36/42] quality fixed-3 t74: complete passed=True (120.293s, 7 calls)
+Gathering data for META...
+   ✓ Detailed fundamental analysis validated for NVDA
+   ✓ Parsed structured fundamental signals for META
+   ✓ Detailed fundamental analysis validated for TSLA
+   ✓ Parsed structured sentiment signals for META
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 META: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: All fundamental inputs are zeros with low-confidence signals and a potential data-quality failure versus genuine distress ambiguity, so detailed verification is needed before relying on the "Hold" assessment.
+
+   Fetching detailed fundamental analysis for: META (attempt 1)
+[37/42] quality fixed-3 t75: complete passed=True (124.905s, 7 calls)
+Gathering data for JPM...
+[38/42] quality fixed-3 t76: complete passed=True (122.066s, 7 calls)
+Gathering data for NVDA...
+   ✓ Detailed fundamental analysis validated for META
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured sentiment signals for NVDA
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured sentiment signals for JPM
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 NVDA: LLM requesting detailed TECHNICAL analysis
+   Reason: Technical data is entirely unavailable (no price history, neutral 50 score), and NVDA is a high-volatility stock near a sentiment catalyst (Q3 earnings beat) where price action nuance is critical for any meaningful hold/buy call.
+
+   Fetching detailed technical analysis for: NVDA (attempt 1)
+   ✗ Error on attempt 1: No price history for NVDA in snapshot
+   Fetching detailed technical analysis for: NVDA (attempt 2)
+   ✗ Error on attempt 2: No price history for NVDA in snapshot
+
+🔍 NVDA: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: All fundamental inputs (P/E, EPS, growth, quality scores) are missing or zero, producing low-confidence placeholder signals that conflict with the bullish sentiment narrative, so detailed fundamental data is essential to verify NVDA's financial condition.
+
+   Fetching detailed fundamental analysis for: NVDA (attempt 1)
+
+🔍 JPM: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: All fundamental verdicts carry Low confidence due to missing valuation, quality, and growth data, and the sentiment catalyst (Dimon succession/CFO transition) warrants a firmer fundamental check before synthesis.
+
+   Fetching detailed fundamental analysis for: JPM (attempt 1)
+[39/42] quality fixed-3 t77: complete passed=False (95.598s, 5 calls)
+Gathering data for TSLA...
+   ✓ Detailed fundamental analysis validated for NVDA
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Detailed fundamental analysis validated for JPM
+   ✓ Parsed structured sentiment signals for TSLA
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 TSLA: LLM requesting detailed TECHNICAL analysis
+   Reason: All technical data is unavailable (no price, trend, or momentum values), so detailed technical analysis is required to establish any price context before a Hold recommendation can be credible for TSLA.
+
+   Fetching detailed technical analysis for: TSLA (attempt 1)
+   ✗ Error on attempt 1: No price history for TSLA in snapshot
+   Fetching detailed technical analysis for: TSLA (attempt 2)
+   ✗ Error on attempt 2: No price history for TSLA in snapshot
+
+🔍 TSLA: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Every fundamental metric (valuation, quality, growth) is missing or zero with low confidence, making detailed fundamental data essential to resolve the apparent data-feed failure before TSLA can be underwritten.
+
+   Fetching detailed fundamental analysis for: TSLA (attempt 1)
+[40/42] quality fixed-3 t79: complete passed=True (79.235s, 5 calls)
+Gathering data for QQQZZ...
+[41/42] quality fixed-3 t78: complete passed=True (90.209s, 5 calls)
+Gathering data for GOOGL...
+   ✓ Parsed structured fundamental signals for QQQZZ
+   ✓ Detailed fundamental analysis validated for TSLA
+   ✓ Parsed structured sentiment signals for QQQZZ
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured sentiment signals for GOOGL
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 GOOGL: LLM requesting detailed TECHNICAL analysis
+   Reason: GOOGL sits at a critical inflection point with deeply oversold RSI (27) within a strong high-ADX downtrend and clear pivot levels ($260.18/$297.40), where the internal tension between bearish trend and early momentum stabilization makes timing and entry nuance essential.
+
+   Fetching detailed technical analysis for: GOOGL (attempt 1)
+[42/42] quality fixed-3 t80: complete passed=True (93.317s, 5 calls)
+[43/42] quality fixed-2 t71: complete passed=True (54.681s, 4 calls)
+   ✓ Detailed technical analysis validated for GOOGL
+
+🔍 GOOGL: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Structured signals sufficient
+
+   Fetching detailed fundamental analysis for: GOOGL (attempt 1)
+   ✓ Detailed fundamental analysis validated for GOOGL
+[44/42] quality fixed-2 t49: complete passed=True (122.748s, 7 calls)
+2026-11-22 22:27:20,894 - openai._base_client - INFO - Retrying request to /chat/completions in 0.376454 seconds
+2026-11-22 22:27:21,549 - openai._base_client - INFO - Retrying request to /chat/completions in 0.779030 seconds
+2026-11-22 22:27:22,894 - openai._base_client - INFO - Retrying request to /chat/completions in 0.398773 seconds
+2026-11-22 22:27:23,580 - openai._base_client - INFO - Retrying request to /chat/completions in 0.802163 seconds
+2026-11-22 22:27:24,956 - openai._base_client - INFO - Retrying request to /chat/completions in 0.498695 seconds
+2026-11-22 22:27:25,745 - openai._base_client - INFO - Retrying request to /chat/completions in 0.976818 seconds
+2026-11-22 22:27:27,249 - openai._base_client - INFO - Retrying request to /chat/completions in 0.471580 seconds
+2026-11-22 22:27:27,983 - openai._base_client - INFO - Retrying request to /chat/completions in 0.996314 seconds
+2026-11-22 22:27:29,547 - openai._base_client - INFO - Retrying request to /chat/completions in 0.470440 seconds
+2026-11-22 22:27:30,254 - openai._base_client - INFO - Retrying request to /chat/completions in 0.842526 seconds
+2026-11-22 22:27:31,655 - openai._base_client - INFO - Retrying request to /chat/completions in 0.468014 seconds
+2026-11-22 22:27:32,376 - openai._base_client - INFO - Retrying request to /chat/completions in 0.961379 seconds
+Gathering data for AAPL...
+Gathering data for MSFT...
+Comparing 2 stocks...
+  Analyzing AAPL...
+  Analyzing MSFT...
+[1/10] quality fixed-regression t21: provider_error passed=True (13.51s, 6 calls) [{'http_status': 429, 'code': '1302'}, {'http_status': 429, 'code': '1302'}, {'http_status': 429, 'code': '1302'}, {'http_status': 429, 'code': '1302'}, {'http_status': 429, 'code': '1302'}, {'http_status': 429, 'code': '1302'}]
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured fundamental signals for MSFT
+⚠️  WARNING: Analysis for AAPL only mentions ticker 2 times!
+   First 200 chars: ```json
+{
+  "ticker": "AAPL",
+  "company_name": "Apple Inc.",
+  "llm_analysis": {
+    "valuation_verdict": {
+      "signal": "Overvalued",
+      "confidence": "High",
+      "reasoning": "AAPL trades a
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured sentiment signals for AAPL
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured sentiment signals for AAPL
+[2/10] quality fixed-regression t01: complete passed=True (37.837s, 3 calls)
+   ✓ Parsed structured sentiment signals for AAPL
+[3/10] quality fixed-regression t11: complete passed=True (38.04s, 3 calls)
+Comparing 3 stocks...
+  Analyzing AAPL...
+   ✓ Parsed structured sentiment signals for MSFT
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 AAPL: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: AAPL shows a significant internal conflict—high confidence "Overvalued" (38.7x P/E, PEG 2.85) against high-quality fundamentals and only moderate growth—creating a classic quality-vs-valuation tension that materially affects the Buy recommendation and warrants deeper analysis before synthesis.
+
+   Fetching detailed fundamental analysis for: AAPL (attempt 1)
+
+🔍 MSFT: LLM requesting detailed TECHNICAL analysis
+   Reason: MSFT sits right at a critical inflection point — hugging lower Bollinger support at $504.52 with a break or bounce imminent, and the technical signals (moderate bearish trend vs. weak-conviction volume and near-oversold RSI) contain enough internal tension that entry/exit timing nuance matters for the synthesis.
+
+   Fetching detailed technical analysis for: MSFT (attempt 1)
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Detailed technical analysis validated for MSFT
+
+🔍 MSFT: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Structured signals sufficient
+
+   Fetching detailed fundamental analysis for: MSFT (attempt 1)
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Detailed fundamental analysis validated for AAPL
+   ✓ Parsed structured sentiment signals for AAPL
+  Analyzing MSFT...
+   ✓ Parsed structured sentiment signals for AAPL
+[4/10] quality fixed-regression t41: complete passed=True (36.41s, 3 calls)
+Comparing 3 stocks...
+  Analyzing NVDA...
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Detailed fundamental analysis validated for MSFT
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured fundamental signals for NVDA
+[5/10] quality fixed-regression t31: complete passed=True (103.762s, 6 calls)
+   ✓ Parsed structured sentiment signals for MSFT
+  Analyzing NVDA...
+   ✓ Parsed structured sentiment signals for NVDA
+  Analyzing TSLA...
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured technical signals for NVDA
+[6/10] quality fixed-regression t36: complete passed=True (124.705s, 7 calls)
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured sentiment signals for MSFT
+[7/10] quality fixed-regression t61: complete passed=True (40.123s, 3 calls)
+Comparing 2 stocks...
+  Analyzing AAPL...
+   ✓ Parsed structured sentiment signals for NVDA
+[8/10] quality fixed-regression t51: complete passed=True (106.29s, 9 calls)
+   ✓ Parsed structured sentiment signals for TSLA
+  Analyzing META...
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured sentiment signals for META
+[9/10] quality fixed-regression t64: complete passed=True (36.192s, 3 calls)
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured sentiment signals for AAPL
+  Analyzing MSFT...
+   ✓ Parsed structured sentiment signals for META
+[10/10] quality fixed-regression t55: complete passed=True (108.465s, 9 calls)
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured sentiment signals for MSFT
+[11/10] quality fixed-regression t21: complete passed=True (75.083s, 6 calls)

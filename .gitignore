@@ -4,3 +4,10 @@ __pycache__/
 yfinance_cache.sqlite
 data/
 .yf_cache/
+.venv-bench/
+.venv-web/
+*.egg-info/
+.DS_Store
+.streamlit/secrets.toml
+.env
+

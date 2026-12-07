@@ -1,0 +1,8 @@
+{
+  "input": "t47: “Report the price for ZZQINVALID” (ticker not in data)",
+  "agent": "Technical errors out; fundamental + sentiment run on empty data; lead synthesizes",
+  "observation": "Fallback formats missing fields as 0: “Price: $0.00, SMA(20): $0.00”",
+  "final": "Report: “current price of $0.00” — a fabricated fact",
+  "where": "Fallbacks turn missing fields into 0s, so absent data looks real. Agent 50% vs baseline 95% here.",
+  "changed": "Fallbacks now say “DATA UNAVAILABLE”. Retest ×3: 50% → 95%, pass^3 4/14 → 12/14."
+}

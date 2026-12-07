@@ -1,0 +1,41 @@
+[project]
+name = "investment"
+version = "0.1.0"
+description = "AI-powered stock evaluation pipeline (multi-agent, cached perspectives)"
+requires-python = ">=3.11"
+dependencies = [
+    # Same versions the Week 7 benchmark ran on (.venv-bench). langchain 0.3 still provides the
+    # AgentExecutor / create_react_agent APIs the portfolio agent uses.
+    "langchain>=0.3.30,<0.4",
+    "langchain-core>=0.3.86,<0.4",
+    "langchain-anthropic>=0.3.22,<0.4",
+    "langchain-openai>=0.3.35,<0.4",
+    "anthropic>=0.76,<1",
+    "openai>=2,<3",
+    "pandas>=2.3,<3",
+    "numpy>=2,<3",
+    "yfinance>=1.1,<2",
+    "yfinance-cache>=0.7,<1",
+    "requests>=2.32,<3",
+    "python-dotenv>=1.2,<2",
+]
+
+[project.optional-dependencies]
+web = [
+    "streamlit==1.51.0",
+]
+dev = [
+    "pytest>=8",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+# Package layout (ROADMAP Phase 4). Root-level *.py files are entrypoint shims.
+include = ["investment*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

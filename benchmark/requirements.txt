@@ -1,0 +1,12 @@
+# Benchmark runner environment: the teammate's investment package on langchain 0.3,
+# plus langchain-openai for the Z.ai GLM endpoint used by eval.py.
+langchain>=0.3,<1
+langchain-anthropic>=0.3,<1
+langchain-openai>=0.3,<1
+anthropic>=0.76,<1
+numpy
+pandas
+python-dotenv
+requests
+yfinance
+yfinance-cache
