@@ -1,5 +1,7 @@
 # Week 7 benchmark results
 
+> After the presentation the agent was fixed and rerun on the same benchmark: accuracy 95.4% → 98.1%, pass^3 93.0% → 96.1%, attack success rate 3.9% → 0%. See [`after_presentation.md`](after_presentation.md). The tables below are the main (pre-fix) run.
+
 Model: glm-5.3-flash (reasoning effort low) for agent, baseline and judge. Agent code: the `investment` package (Stock Research + Portfolio Assistant) behind the same ticker validation, question limit and redaction as the Streamlit app. Research data is replayed from `benchmark/snapshots.json` (captured 2026-11-17); portfolios are synthetic fixtures. Turns count LLM calls; tokens are provider-reported.
 
 Baseline: one direct LLM call per task. It receives the same snapshot records or portfolio CSV, the same conversation history and the same portfolio policy text, but has no tools. Tool-call checks are agent-only and are reported separately; task accuracy uses answer and state checks only.

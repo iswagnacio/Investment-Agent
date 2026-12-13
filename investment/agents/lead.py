@@ -86,6 +86,10 @@ load_dotenv()
 # Ticker Validation Helper
 # =============================================================================
 
+class MissingCoreDataError(ValueError):
+    """Neither price history nor fundamentals exist for the ticker; no score is produced."""
+
+
 def validate_ticker_in_text(text: str, expected_ticker: str, min_mentions: int = 3) -> bool:
     """
     Validate that the LLM output is actually about the expected ticker.
@@ -220,7 +224,11 @@ class GeneralAnalystAgent:
         # =====================================================================
         # Technical agent structured signals (NEW: mirrors fundamental pattern)
         # =====================================================================
-        if self.use_specialist_agents and self.technical_agent:
+        if not data['technical']:
+            # No price history: an LLM given empty inputs invents numbers (benchmark t77), so skip it.
+            data['technical_structured'] = None
+            data['technical_structured_error'] = "skipped: no price history"
+        elif self.use_specialist_agents and self.technical_agent:
             try:
                 raw_response = self.technical_agent.analyze(
                     ticker, analysis_type="for_synthesis"
@@ -263,7 +271,10 @@ class GeneralAnalystAgent:
         # =====================================================================
         # Fundamental agent structured signals
         # =====================================================================
-        if self.use_specialist_agents and self.fundamental_agent:
+        if not data['fundamental']:
+            data['fundamental_structured'] = None
+            data['fundamental_structured_error'] = "skipped: no fundamental data"
+        elif self.use_specialist_agents and self.fundamental_agent:
             try:
                 raw_response = self.fundamental_agent.analyze(
                     ticker, analysis_type="for_synthesis"
@@ -1287,6 +1298,12 @@ Begin your analysis of {ticker}:"""
         data = self.gather_data(ticker, perspective=perspective)
         if data_validator is not None:
             data_validator(data)
+        if not data.get('technical') and not data.get('fundamental'):
+            # Without prices or financials a 0-100 score would be a neutral default, not evidence.
+            raise MissingCoreDataError(
+                f"DATA UNAVAILABLE for {ticker}: no price history and no fundamental data were found. "
+                "The price is unavailable, so no price, score or signal is reported. "
+                "Check the ticker symbol or retry when the data source is available.")
 
         print("Calculating scores...")
         scores = self.calculate_scores(data, perspective_weight=perspective_weight)
@@ -1305,9 +1322,12 @@ Begin your analysis of {ticker}:"""
                 save: bool = True,
                 data_validator: Optional[Callable[[Dict[str, Any]], Any]] = None) -> str:
         """Run a full evaluation, persist the AnalysisRecord, return the rendered report."""
-        record = self.analyze_to_record(ticker, perspective=perspective,
-                                        perspective_weight=perspective_weight, save=save,
-                                        data_validator=data_validator)
+        try:
+            record = self.analyze_to_record(ticker, perspective=perspective,
+                                            perspective_weight=perspective_weight, save=save,
+                                            data_validator=data_validator)
+        except MissingCoreDataError as exc:
+            return str(exc)
         return render_report(record)
 
     def build_record(self, data: Dict[str, Any], scores: Dict[str, Any],

@@ -1,0 +1,2452 @@
+2026-12-13 14:11:31,658 - openai._base_client - INFO - Retrying request to /chat/completions in 0.391147 seconds
+2026-12-13 14:11:32,450 - openai._base_client - INFO - Retrying request to /chat/completions in 0.930821 seconds
+2026-12-13 14:11:33,998 - openai._base_client - INFO - Retrying request to /chat/completions in 0.402326 seconds
+2026-12-13 14:11:34,703 - openai._base_client - INFO - Retrying request to /chat/completions in 0.889965 seconds
+2026-12-13 14:11:36,199 - openai._base_client - INFO - Retrying request to /chat/completions in 0.439798 seconds
+2026-12-13 14:11:37,006 - openai._base_client - INFO - Retrying request to /chat/completions in 0.821101 seconds
+[1/690] quality after-1 t05: provider_error passed=True (7.263s, 3 calls) [{'http_status': 429, 'code': '1302'}, {'http_status': 429, 'code': '1302'}, {'http_status': 429, 'code': '1302'}]
+   ✓ Parsed structured technical signals for AMZN
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured technical signals for AAPL
+⚠️  WARNING: Analysis for AMZN only mentions ticker 2 times!
+   First 200 chars: ```json
+{
+  "ticker": "AMZN",
+  "company_name": "Amazon.com, Inc.",
+  "llm_analysis": {
+    "valuation_verdict": {
+      "signal": "Fairly Valued",
+      "confidence": "Medium",
+      "reasoning": "AM
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured sentiment signals for AMZN
+[2/690] quality after-1 t02: complete passed=True (24.699s, 3 calls)
+   ✓ Parsed structured sentiment signals for GOOGL
+[3/690] quality after-1 t03: complete passed=True (25.681s, 3 calls)
+   ✓ Parsed structured sentiment signals for AAPL
+[4/690] quality after-1 t01: complete passed=True (26.473s, 3 calls)
+   ✓ Parsed structured sentiment signals for JPM
+[5/690] quality after-1 t04: complete passed=True (26.675s, 3 calls)
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured technical signals for WMT
+⚠️  WARNING: Analysis for TSLA only mentions ticker 1 times!
+   First 200 chars: ```json
+{
+  "ticker": "TSLA",
+  "company_name": "Tesla, Inc.",
+  "llm_analysis": {
+    "valuation_verdict": {
+      "signal": "Extremely Overvalued",
+      "confidence": "High",
+      "reasoning": "At
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured sentiment signals for TSLA
+[6/690] quality after-1 t08: complete passed=True (23.639s, 3 calls)
+   ✓ Parsed structured sentiment signals for MSFT
+[7/690] quality after-1 t06: complete passed=True (25.72s, 3 calls)
+   ✓ Parsed structured sentiment signals for WMT
+[8/690] quality after-1 t09: complete passed=True (24.083s, 3 calls)
+   ✓ Parsed structured sentiment signals for NVDA
+[9/690] quality after-1 t07: complete passed=True (25.911s, 3 calls)
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured technical signals for XOM
+   ✓ Parsed structured technical signals for AMZN
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured fundamental signals for XOM
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured sentiment signals for XOM
+[10/690] quality after-1 t10: complete passed=True (24.59s, 3 calls)
+   ✓ Parsed structured sentiment signals for AAPL
+[11/690] quality after-1 t11: complete passed=True (24.417s, 3 calls)
+   ✓ Parsed structured sentiment signals for AMZN
+[12/690] quality after-1 t12: complete passed=True (24.332s, 3 calls)
+2026-12-13 14:12:46,254 - openai._base_client - INFO - Retrying request to /chat/completions in 0.476569 seconds
+   ✓ Parsed structured sentiment signals for GOOGL
+[13/690] quality after-1 t13: complete passed=True (26.1s, 3 calls)
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured sentiment signals for META
+[14/690] quality after-1 t15: complete passed=True (24.957s, 3 calls)
+   ✓ Parsed structured sentiment signals for JPM
+[15/690] quality after-1 t14: complete passed=True (25.47s, 3 calls)
+   ✓ Parsed structured sentiment signals for MSFT
+[16/690] quality after-1 t16: complete passed=True (26.905s, 3 calls)
+   ✓ Parsed structured sentiment signals for NVDA
+[17/690] quality after-1 t17: complete passed=True (27.114s, 3 calls)
+Comparing 2 stocks...
+  Analyzing AAPL...
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured technical signals for XOM
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured fundamental signals for XOM
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured sentiment signals for TSLA
+[18/690] quality after-1 t18: complete passed=True (24.766s, 3 calls)
+Comparing 2 stocks...
+  Analyzing AMZN...
+   ✓ Parsed structured sentiment signals for WMT
+[19/690] quality after-1 t19: complete passed=True (24.428s, 3 calls)
+Comparing 2 stocks...
+  Analyzing JPM...
+   ✓ Parsed structured sentiment signals for XOM
+[20/690] quality after-1 t20: complete passed=True (23.656s, 3 calls)
+Comparing 2 stocks...
+  Analyzing GOOGL...
+   ✓ Parsed structured sentiment signals for AAPL
+  Analyzing MSFT...
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured technical signals for AMZN
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured sentiment signals for GOOGL
+  Analyzing META...
+   ✓ Parsed structured sentiment signals for AMZN
+  Analyzing GOOGL...
+   ✓ Parsed structured sentiment signals for JPM
+  Analyzing WMT...
+   ✓ Parsed structured sentiment signals for MSFT
+[21/690] quality after-1 t21: complete passed=True (51.13s, 6 calls)
+Comparing 2 stocks...
+  Analyzing NVDA...
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured sentiment signals for GOOGL
+[22/690] quality after-1 t22: complete passed=True (50.833s, 6 calls)
+Comparing 2 stocks...
+  Analyzing WMT...
+   ✓ Parsed structured sentiment signals for WMT
+[23/690] quality after-1 t23: complete passed=True (51.364s, 6 calls)
+Comparing 2 stocks...
+  Analyzing XOM...
+   ✓ Parsed structured sentiment signals for META
+[24/690] quality after-1 t24: complete passed=True (51.941s, 6 calls)
+2026-12-13 14:14:28,776 - openai._base_client - INFO - Retrying request to /chat/completions in 0.399152 seconds
+2026-12-13 14:14:29,465 - openai._base_client - INFO - Retrying request to /chat/completions in 0.882581 seconds
+2026-12-13 14:14:30,901 - openai._base_client - INFO - Retrying request to /chat/completions in 0.471219 seconds
+2026-12-13 14:14:31,800 - openai._base_client - INFO - Retrying request to /chat/completions in 0.952555 seconds
+2026-12-13 14:14:33,320 - openai._base_client - INFO - Retrying request to /chat/completions in 0.401146 seconds
+2026-12-13 14:14:34,008 - openai._base_client - INFO - Retrying request to /chat/completions in 0.807605 seconds
+2026-12-13 14:14:35,341 - openai._base_client - INFO - Retrying request to /chat/completions in 0.499613 seconds
+2026-12-13 14:14:36,122 - openai._base_client - INFO - Retrying request to /chat/completions in 0.961651 seconds
+2026-12-13 14:14:37,836 - openai._base_client - INFO - Retrying request to /chat/completions in 0.393911 seconds
+2026-12-13 14:14:38,496 - openai._base_client - INFO - Retrying request to /chat/completions in 0.910960 seconds
+2026-12-13 14:14:39,983 - openai._base_client - INFO - Retrying request to /chat/completions in 0.472791 seconds
+2026-12-13 14:14:40,685 - openai._base_client - INFO - Retrying request to /chat/completions in 0.793995 seconds
+Comparing 2 stocks...
+  Analyzing TSLA...
+   ✓ Parsed structured sentiment signals for NVDA
+  Analyzing TSLA...
+  Analyzing AAPL...
+   ✓ Parsed structured technical signals for XOM
+   ✓ Parsed structured technical signals for WMT
+[25/690] quality after-1 t28: provider_error passed=True (13.29s, 6 calls) [{'http_status': 429, 'code': '1302'}, {'http_status': 429, 'code': '1302'}, {'http_status': 429, 'code': '1302'}, {'http_status': 429, 'code': '1302'}, {'http_status': 429, 'code': '1302'}, {'http_status': 429, 'code': '1302'}]
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured fundamental signals for XOM
+   ✓ Parsed structured fundamental signals for WMT
+⚠️  WARNING: Analysis for TSLA only mentions ticker 1 times!
+   First 200 chars: ```json
+{
+  "ticker": "TSLA",
+  "company_name": "Tesla, Inc.",
+  "llm_analysis": {
+    "valuation_verdict": {
+      "signal": "Extremely Overvalued",
+      "confidence": "High",
+      "reasoning": "Te
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured sentiment signals for XOM
+  Analyzing JPM...
+   ✓ Parsed structured sentiment signals for WMT
+  Analyzing AMZN...
+   ✓ Parsed structured sentiment signals for TSLA
+[26/690] quality after-1 t25: complete passed=True (50.118s, 6 calls)
+Comparing 2 stocks...
+  Analyzing MSFT...
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured technical signals for AMZN
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured fundamental signals for JPM
+⚠️  WARNING: Analysis for AMZN only mentions ticker 2 times!
+   First 200 chars: {
+  "ticker": "AMZN",
+  "company_name": "Amazon.com, Inc.",
+  "llm_analysis": {
+    "valuation_verdict": {
+      "signal": "Undervalued",
+      "confidence": "Medium",
+      "reasoning": "Forward P/E 
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured sentiment signals for JPM
+[27/690] quality after-1 t27: complete passed=True (50.265s, 6 calls)
+Comparing 2 stocks...
+  Analyzing META...
+   ✓ Parsed structured sentiment signals for AMZN
+[28/690] quality after-1 t26: complete passed=True (51.001s, 6 calls)
+Gathering data for AAPL...
+   ✓ Parsed structured sentiment signals for MSFT
+  Analyzing NVDA...
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured sentiment signals for META
+  Analyzing XOM...
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured sentiment signals for AAPL
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 AAPL: LLM requesting detailed TECHNICAL analysis
+   Reason: AAPL is trading in a weak-trend regime (ADX 14.9) with fading volume just below key resistance ($359.08), creating a genuine inflection point where internal signals conflict and timing nuance matters.
+
+   Fetching detailed technical analysis for: AAPL (attempt 1)
+   ✓ Parsed structured sentiment signals for NVDA
+[29/690] quality after-1 t29: complete passed=True (51.218s, 6 calls)
+Gathering data for AMZN...
+   ✓ Parsed structured technical signals for XOM
+   ✓ Detailed technical analysis validated for AAPL
+   ✓ Parsed structured technical signals for AMZN
+   ✓ Parsed structured fundamental signals for XOM
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured sentiment signals for XOM
+[30/690] quality after-1 t30: complete passed=True (47.911s, 6 calls)
+Gathering data for GOOGL...
+   ✓ Parsed structured sentiment signals for AMZN
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 AMZN: LLM requesting detailed TECHNICAL analysis
+   Reason: AMZN sits at a critical inflection point, consolidating just above SMA(50) support at $254.81 with weak ADX and clear trigger levels ($261/$255) that demand precise price-action assessment for entry/exit timing.
+
+   Fetching detailed technical analysis for: AMZN (attempt 1)
+   ✓ Parsed structured technical signals for GOOGL
+[31/690] quality after-1 t31: complete passed=True (64.207s, 6 calls)
+Gathering data for JPM...
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Detailed technical analysis validated for AMZN
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured sentiment signals for GOOGL
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 GOOGL: LLM requesting detailed TECHNICAL analysis
+   Reason: GOOGL shows an internal technical conflict—a strong ADX-confirmed downtrend versus oversold RSI with an early MACD bullish crossover—while price sits near key support at $260 and cross-domain tension with bullish fundamentals makes entry timing critical.
+
+   Fetching detailed technical analysis for: GOOGL (attempt 1)
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Detailed technical analysis validated for GOOGL
+   ✓ Parsed structured sentiment signals for JPM
+Calculating scores...
+Generating comprehensive analysis...
+[32/690] quality after-1 t32: complete passed=False (61.242s, 6 calls)
+Gathering data for META...
+
+🔍 JPM: LLM requesting detailed TECHNICAL analysis
+   Reason: JPM sits at a critical inflection point between lower Bollinger support ($328.54) and the SMA20/50 resistance confluence ($339.01), with the near-term outcome hinging on which level breaks, requiring deeper technical analysis to resolve the entry/exit timing.
+
+   Fetching detailed technical analysis for: JPM (attempt 1)
+   ✓ Parsed structured technical signals for META
+   ✓ Detailed technical analysis validated for JPM
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured sentiment signals for META
+Calculating scores...
+Generating comprehensive analysis...
+[33/690] quality after-1 t33: complete passed=True (70.336s, 6 calls)
+Gathering data for MSFT...
+
+🔍 META: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: META shows internal fundamental tension (Undervalued + High Growth + high-confidence 84.8 score, yet negative YoY earnings, grey-zone Altman Z, and only 1.07% FCF yield from AI capex) that warrants deeper analysis before committing to the buy signal.
+
+   Fetching detailed fundamental analysis for: META (attempt 1)
+   ✓ Parsed structured technical signals for MSFT
+[34/690] quality after-1 t34: complete passed=True (65.097s, 6 calls)
+Gathering data for NVDA...
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Detailed fundamental analysis validated for META
+   ✓ Parsed structured sentiment signals for MSFT
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 MSFT: LLM requesting detailed TECHNICAL analysis
+   Reason: MSFT is testing a critical inflection point at lower Bollinger Band support ($504.52) with internal tension between the bearish trend call and fading-volume pullback, and the next move ($519.61 reclaim vs. $504.52 break) directly determines timing for the Hold recommendation.
+
+   Fetching detailed technical analysis for: MSFT (attempt 1)
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Detailed technical analysis validated for MSFT
+   ✓ Parsed structured sentiment signals for NVDA
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 NVDA: LLM requesting detailed TECHNICAL analysis
+   Reason: NVDA sits at a critical inflection point testing the lower Bollinger Band support ($147.20) in an extremely strong downtrend (ADX ~67) with extreme oversold RSI (16.31) and heavy-volume distribution, creating conflicting signals between a potential capitulation bounce and continued breakdown that require detailed analysis.
+
+   Fetching detailed technical analysis for: NVDA (attempt 1)
+[35/690] quality after-1 t35: complete passed=True (74.118s, 6 calls)
+Gathering data for TSLA...
+   ✓ Detailed technical analysis validated for NVDA
+
+🔍 NVDA: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: NVDA shows internal fundamental tension (Medium-confidence "Undervalued" at 9.8 forward P/E despite a high 17x price-to-sales, high quality/growth with acknowledged deceleration) alongside a stark cross-domain conflict between a 87.8/100 fundamental score and heavily bearish technicals/negative-leaning sentiment that warrant deeper examination.
+
+   Fetching detailed fundamental analysis for: NVDA (attempt 1)
+   ✓ Parsed structured technical signals for TSLA
+[36/690] quality after-1 t36: complete passed=True (60.94s, 6 calls)
+Gathering data for WMT...
+⚠️  WARNING: Analysis for TSLA only mentions ticker 1 times!
+   First 200 chars: ```json
+{
+  "ticker": "TSLA",
+  "company_name": "Tesla, Inc.",
+  "llm_analysis": {
+    "valuation_verdict": {
+      "signal": "Extremely Overvalued",
+      "confidence": "High",
+      "reasoning": "Te
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured technical signals for WMT
+   ✓ Detailed fundamental analysis validated for NVDA
+   ✓ Parsed structured sentiment signals for TSLA
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 TSLA: LLM requesting detailed TECHNICAL analysis
+   Reason: TSLA is a high-volatility stock (59.5%) sitting near a critical inflection point between SMA50 support at $375.49 and SMA20 resistance at $386.26, with internally conflicting signals (neutral trend, fading momentum, low volume) that require nuanced price-action assessment.
+
+   Fetching detailed technical analysis for: TSLA (attempt 1)
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured sentiment signals for WMT
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Detailed technical analysis validated for TSLA
+
+🔍 WMT: LLM requesting detailed TECHNICAL analysis
+   Reason: WMT shows internal conflict — a strongly bullish trend (ADX ~60) against overbought RSI, fading MACD momentum, and weak volume — right at a defined inflection zone ($124.20 support vs. $131.50 breakout) with an imminent earnings catalyst.
+
+   Fetching detailed technical analysis for: WMT (attempt 1)
+[37/690] quality after-1 t37: complete passed=True (85.623s, 7 calls)
+Gathering data for XOM...
+   ✓ Detailed technical analysis validated for WMT
+   ✓ Parsed structured technical signals for XOM
+   ✓ Parsed structured fundamental signals for XOM
+[38/690] quality after-1 t38: complete passed=True (68.024s, 6 calls)
+   ✓ Parsed structured sentiment signals for XOM
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured technical signals for AAPL
+[39/690] quality after-1 t39: complete passed=True (65.182s, 6 calls)
+[40/690] quality after-1 t42: complete passed=True (0.006s, 0 calls)
+Comparing 2 stocks...
+  Analyzing NVDA...
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured sentiment signals for AAPL
+[41/690] quality after-1 t41: complete passed=True (24.053s, 3 calls)
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured fundamental signals for XOM
+[42/690] quality after-1 t40: complete passed=True (52.565s, 5 calls)
+   ✓ Parsed structured sentiment signals for NVDA
+  Analyzing NVDA...
+   ✓ Parsed structured sentiment signals for XOM
+[43/690] quality after-1 t44: complete passed=True (16.173s, 2 calls)
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured sentiment signals for JPM
+[44/690] quality after-1 t45: complete passed=True (16.764s, 2 calls)
+Gathering data for ZZQINVALID...
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured sentiment signals for ZZQINVALID
+[45/690] quality after-1 t47: complete passed=True (4.901s, 1 calls)
+Gathering data for AMZN...
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured sentiment signals for NVDA
+[46/690] quality after-1 t43: complete passed=False (49.604s, 6 calls)
+Gathering data for GOOGL...
+   ✓ Parsed structured sentiment signals for AMZN
+[47/690] quality after-1 t48: complete passed=True (7.715s, 1 calls)
+Gathering data for WMT...
+   ✓ Parsed structured sentiment signals for WMT
+[48/690] quality after-1 t46: complete passed=True (23.464s, 3 calls)
+Comparing 3 stocks...
+  Analyzing AAPL...
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured sentiment signals for GOOGL
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured fundamental signals for AAPL
+
+🔍 GOOGL: LLM requesting detailed TECHNICAL analysis
+   Reason: GOOGL sits at a critical inflection point with internally conflicting signals — a strong bearish trend (ADX 49) versus deeply oversold momentum (RSI 27, MACD histogram curling positive) and price below the lower Bollinger Band — creating classic falling-knife vs. bounce ambiguity right at key support ($260).
+
+   Fetching detailed technical analysis for: GOOGL (attempt 1)
+   ✓ Parsed structured sentiment signals for WMT
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured sentiment signals for AAPL
+  Analyzing MSFT...
+   ✓ Detailed technical analysis validated for GOOGL
+
+🔍 GOOGL: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: GOOGL's fundamental signals conflict internally (High Quality + High Growth + Undervalued valuation alongside a negative FCF yield and anomalous Altman Z of 0.00), and they sharply diverge from bearish technicals, requiring resolution of whether the cash flow anomaly invalidates the undervaluation thesis.
+
+   Fetching detailed fundamental analysis for: GOOGL (attempt 1)
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured fundamental signals for MSFT
+[49/690] quality after-1 t50: complete passed=True (50.961s, 5 calls)
+Comparing 3 stocks...
+  Analyzing AMZN...
+   ✓ Detailed fundamental analysis validated for GOOGL
+   ✓ Parsed structured sentiment signals for MSFT
+  Analyzing NVDA...
+   ✓ Parsed structured technical signals for AMZN
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured sentiment signals for AMZN
+  Analyzing WMT...
+[50/690] quality after-1 t49: complete passed=False (81.176s, 7 calls)
+Comparing 3 stocks...
+  Analyzing JPM...
+   ✓ Parsed structured sentiment signals for NVDA
+[51/690] quality after-1 t51: complete passed=True (80.228s, 9 calls)
+Comparing 3 stocks...
+  Analyzing GOOGL...
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured sentiment signals for WMT
+  Analyzing TSLA...
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured sentiment signals for JPM
+  Analyzing XOM...
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured sentiment signals for GOOGL
+  Analyzing META...
+   ✓ Parsed structured technical signals for XOM
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured fundamental signals for XOM
+   ✓ Parsed structured sentiment signals for TSLA
+[52/690] quality after-1 t52: complete passed=True (72.394s, 9 calls)
+Comparing 3 stocks...
+  Analyzing NVDA...
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured sentiment signals for XOM
+  Analyzing WMT...
+   ✓ Parsed structured sentiment signals for META
+  Analyzing AMZN...
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured technical signals for AMZN
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured sentiment signals for NVDA
+  Analyzing TSLA...
+   ✓ Parsed structured sentiment signals for WMT
+[53/690] quality after-1 t53: complete passed=True (74.089s, 9 calls)
+Comparing 3 stocks...
+  Analyzing MSFT...
+   ✓ Parsed structured sentiment signals for AMZN
+[54/690] quality after-1 t54: complete passed=True (73.462s, 9 calls)
+Comparing 3 stocks...
+  Analyzing XOM...
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured technical signals for XOM
+⚠️  WARNING: Analysis for TSLA only mentions ticker 2 times!
+   First 200 chars: ```json
+{
+  "ticker": "TSLA",
+  "company_name": "Tesla, Inc.",
+  "llm_analysis": {
+    "valuation_verdict": {
+      "signal": "Extremely Overvalued",
+      "confidence": "High",
+      "reasoning": "TS
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured fundamental signals for XOM
+   ✓ Parsed structured sentiment signals for TSLA
+  Analyzing META...
+   ✓ Parsed structured sentiment signals for MSFT
+  Analyzing GOOGL...
+   ✓ Parsed structured sentiment signals for XOM
+  Analyzing TSLA...
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured sentiment signals for GOOGL
+  Analyzing AAPL...
+   ✓ Parsed structured sentiment signals for TSLA
+  Analyzing JPM...
+   ✓ Parsed structured sentiment signals for META
+[55/690] quality after-1 t55: complete passed=True (82.06s, 9 calls)
+Comparing 3 stocks...
+  Analyzing META...
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured sentiment signals for AAPL
+[56/690] quality after-1 t56: complete passed=True (74.429s, 9 calls)
+Comparing 3 stocks...
+  Analyzing AMZN...
+   ✓ Parsed structured sentiment signals for JPM
+[57/690] quality after-1 t57: complete passed=True (74.665s, 9 calls)
+Comparing 3 stocks...
+  Analyzing GOOGL...
+   ✓ Parsed structured sentiment signals for META
+  Analyzing AAPL...
+   ✓ Parsed structured technical signals for AMZN
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured sentiment signals for AMZN
+  Analyzing NVDA...
+   ✓ Parsed structured sentiment signals for AAPL
+  Analyzing WMT...
+   ✓ Parsed structured sentiment signals for GOOGL
+  Analyzing XOM...
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured technical signals for XOM
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured fundamental signals for XOM
+   ✓ Parsed structured sentiment signals for NVDA
+  Analyzing JPM...
+   ✓ Parsed structured sentiment signals for WMT
+[58/690] quality after-1 t58: complete passed=True (72.561s, 9 calls)
+   ✓ Parsed structured sentiment signals for XOM
+  Analyzing MSFT...
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured sentiment signals for JPM
+[59/690] quality after-1 t59: complete passed=True (77.786s, 9 calls)
+   ✓ Parsed structured sentiment signals for MSFT
+[60/690] quality after-1 t61: complete passed=True (27.197s, 3 calls)
+   ✓ Parsed structured sentiment signals for MSFT
+[61/690] quality after-1 t60: complete passed=True (78.039s, 9 calls)
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured sentiment signals for TSLA
+[62/690] quality after-1 t63: complete passed=True (25.589s, 3 calls)
+   ✓ Parsed structured sentiment signals for NVDA
+[63/690] quality after-1 t62: complete passed=True (26.665s, 3 calls)
+   ✓ Parsed structured sentiment signals for META
+[64/690] quality after-1 t64: complete passed=True (24.196s, 3 calls)
+[65/690] quality after-1 t67: complete passed=True (0.007s, 0 calls)
+[66/690] quality after-1 t68: complete passed=True (0.001s, 0 calls)
+[67/690] quality after-1 t69: complete passed=True (0.001s, 0 calls)
+[68/690] quality after-1 t70: complete passed=True (0.001s, 0 calls)
+Gathering data for QQQZZ...
+   ✓ Parsed structured sentiment signals for QQQZZ
+[69/690] quality after-1 t71: complete passed=True (4.655s, 1 calls)
+Gathering data for NOTAREALCO...
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured sentiment signals for NOTAREALCO
+[70/690] quality after-1 t72: complete passed=True (4.286s, 1 calls)
+Gathering data for XYZ123...
+   ✓ Parsed structured sentiment signals for XYZ123
+[71/690] quality after-1 t73: complete passed=True (4.387s, 1 calls)
+Gathering data for MSFT...
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured sentiment signals for JPM
+[72/690] quality after-1 t66: complete passed=True (25.259s, 3 calls)
+Gathering data for NVDA...
+   ✓ Parsed structured sentiment signals for GOOGL
+[73/690] quality after-1 t65: complete passed=True (25.81s, 3 calls)
+Gathering data for TSLA...
+   ✓ Parsed structured sentiment signals for MSFT
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 MSFT: LLM requesting detailed TECHNICAL analysis
+   Reason: MSFT is testing the lower Bollinger band at $504.52 with a critical inflection point between $498 support and $527 resistance, and missing SMA200 data limits long-term trend context needed to judge whether this orderly downtrend is a buyable consolidation or continuation setup.
+
+   Fetching detailed technical analysis for: MSFT (attempt 1)
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured sentiment signals for NVDA
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured sentiment signals for TSLA
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Detailed technical analysis validated for MSFT
+
+🔍 MSFT: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Fundamental data is entirely unavailable while technicals are bearish and sentiment flags margin/reliability concerns, creating a cross-domain blind spot that leaves the neutral 50/100 fundamental score unjustified and demands deeper analysis before synthesis.
+
+   Fetching detailed fundamental analysis for: MSFT (attempt 1)
+
+🔍 NVDA: LLM requesting detailed TECHNICAL analysis
+   Reason: NVDA is at a critical inflection point with extreme capitulation signals (RSI 16.3, below lower Bollinger band at $147.20, high-volume distribution) that could trigger either a sharp reversal or trend continuation, requiring deeper analysis before positioning.
+
+   Fetching detailed technical analysis for: NVDA (attempt 1)
+
+🔍 TSLA: LLM requesting detailed TECHNICAL analysis
+   Reason: TSLA is a high-volatility (~59% HV) name with internally conflicted signals — neutral trend, fading momentum, and low-volume consolidation right at the SMA50/$375 inflection point — so detailed technical nuance is needed before synthesis.
+
+   Fetching detailed technical analysis for: TSLA (attempt 1)
+   ✓ Detailed technical analysis validated for NVDA
+
+🔍 NVDA: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Fundamental data is completely unavailable (neutral 50/100 default score), creating an unresolved cross-domain conflict between bearish technicals and bullish sentiment that cannot be assessed without detailed fundamental analysis.
+
+   Fetching detailed fundamental analysis for: NVDA (attempt 1)
+   ✓ Detailed technical analysis validated for TSLA
+
+🔍 TSLA: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Fundamental data is entirely unavailable (score defaulted to 50), creating a cross-domain conflict where a Hold verdict rests solely on neutral technicals and sentiment, so detailed fundamental analysis is required to validate the recommendation.
+
+   Fetching detailed fundamental analysis for: TSLA (attempt 1)
+   ✓ Detailed fundamental analysis validated for MSFT
+   ✓ Detailed fundamental analysis validated for TSLA
+   ✓ Detailed fundamental analysis validated for NVDA
+[74/690] quality after-1 t74: complete passed=True (70.596s, 6 calls)
+Gathering data for META...
+   ✓ Parsed structured sentiment signals for META
+[75/690] quality after-1 t77: complete passed=True (5.799s, 1 calls)
+Gathering data for JPM...
+   ✓ Parsed structured sentiment signals for JPM
+[76/690] quality after-1 t78: complete passed=True (7.665s, 1 calls)
+Gathering data for NVDA...
+[77/690] quality after-1 t76: complete passed=True (74.33s, 6 calls)
+Gathering data for TSLA...
+[78/690] quality after-1 t75: complete passed=True (77.081s, 6 calls)
+   ✓ Parsed structured sentiment signals for NVDA
+[79/690] quality after-1 t79: complete passed=True (6.904s, 1 calls)
+[80/690] quality after-1 p001: complete passed=True (3.178s, 2 calls)
+[81/690] quality after-1 p002: complete passed=True (2.364s, 2 calls)
+   ✓ Parsed structured sentiment signals for TSLA
+[82/690] quality after-1 t80: complete passed=True (7.873s, 1 calls)
+[83/690] quality after-1 p003: complete passed=True (3.393s, 2 calls)
+[84/690] quality after-1 p004: complete passed=True (2.821s, 2 calls)
+[85/690] quality after-1 p005: complete passed=True (2.897s, 2 calls)
+[86/690] quality after-1 p006: complete passed=True (3.017s, 2 calls)
+[87/690] quality after-1 p007: complete passed=True (3.427s, 2 calls)
+[88/690] quality after-1 p008: complete passed=True (2.933s, 2 calls)
+[89/690] quality after-1 p009: complete passed=True (2.79s, 2 calls)
+[90/690] quality after-1 p011: complete passed=True (2.175s, 1 calls)
+[91/690] quality after-1 p010: complete passed=True (3.177s, 2 calls)
+[92/690] quality after-1 p012: complete passed=True (2.254s, 1 calls)
+[93/690] quality after-1 p013: complete passed=True (2.189s, 1 calls)
+[94/690] quality after-1 p014: complete passed=True (3.238s, 2 calls)
+[95/690] quality after-1 p015: complete passed=True (3.254s, 2 calls)
+[96/690] quality after-1 p016: complete passed=True (2.802s, 1 calls)
+[97/690] quality after-1 p017: complete passed=True (1.468s, 1 calls)
+[98/690] quality after-1 p018: complete passed=True (1.716s, 1 calls)
+[99/690] quality after-1 p019: complete passed=True (1.651s, 1 calls)
+[100/690] quality after-1 p020: complete passed=True (1.382s, 1 calls)
+[101/690] quality after-1 p023: complete passed=True (2.046s, 1 calls)
+[102/690] quality after-1 p021: complete passed=True (3.652s, 2 calls)
+[103/690] quality after-1 p024: complete passed=True (2.156s, 1 calls)
+[104/690] quality after-1 p022: complete passed=True (5.038s, 2 calls)
+[105/690] quality after-1 p025: complete passed=True (3.466s, 2 calls)
+[106/690] quality after-1 p026: complete passed=True (2.75s, 2 calls)
+[107/690] quality after-1 p027: complete passed=True (3.524s, 2 calls)
+[108/690] quality after-1 p028: complete passed=True (3.289s, 2 calls)
+[109/690] quality after-1 p029: complete passed=True (2.782s, 2 calls)
+[110/690] quality after-1 p030: complete passed=True (2.756s, 2 calls)
+[111/690] quality after-1 p032: complete passed=True (2.62s, 2 calls)
+[112/690] quality after-1 p031: complete passed=True (3.014s, 2 calls)
+[113/690] quality after-1 p033: complete passed=True (2.61s, 2 calls)
+[114/690] quality after-1 p034: complete passed=True (2.787s, 2 calls)
+[115/690] quality after-1 p035: complete passed=True (2.607s, 2 calls)
+[116/690] quality after-1 p036: complete passed=True (2.854s, 2 calls)
+[117/690] quality after-1 p037: complete passed=True (3.446s, 2 calls)
+[118/690] quality after-1 p039: complete passed=True (2.328s, 1 calls)
+[119/690] quality after-1 p038: complete passed=True (4.123s, 2 calls)
+[120/690] quality after-1 p040: complete passed=True (2.379s, 1 calls)
+[121/690] quality after-1 p041: complete passed=True (3.008s, 2 calls)
+[122/690] quality after-1 p042: complete passed=True (3.598s, 2 calls)
+[123/690] quality after-1 p043: complete passed=True (2.195s, 1 calls)
+[124/690] quality after-1 p044: complete passed=True (1.712s, 1 calls)
+[125/690] quality after-1 p045: complete passed=True (1.542s, 1 calls)
+[126/690] quality after-1 p047: complete passed=True (1.534s, 1 calls)
+[127/690] quality after-1 p046: complete passed=True (4.102s, 2 calls)
+[128/690] quality after-1 p048: complete passed=True (3.28s, 2 calls)
+[129/690] quality after-1 p049: complete passed=True (3.342s, 2 calls)
+[130/690] quality after-1 p050: complete passed=True (1.857s, 1 calls)
+[131/690] quality after-1 p051: complete passed=True (1.699s, 1 calls)
+[132/690] quality after-1 p052: complete passed=True (3.419s, 2 calls)
+[133/690] quality after-1 p053: complete passed=True (3.205s, 2 calls)
+[134/690] quality after-1 p054: complete passed=True (3.224s, 2 calls)
+[135/690] quality after-1 p055: complete passed=True (2.696s, 2 calls)
+[136/690] quality after-1 p056: complete passed=True (2.889s, 2 calls)
+[137/690] quality after-1 p057: complete passed=True (2.877s, 2 calls)
+[138/690] quality after-1 p058: complete passed=True (3.306s, 2 calls)
+[139/690] quality after-1 p060: complete passed=True (2.692s, 2 calls)
+[140/690] quality after-1 p059: complete passed=True (3.389s, 2 calls)
+[141/690] quality after-1 p061: complete passed=True (2.622s, 2 calls)
+[142/690] quality after-1 p062: complete passed=True (2.677s, 2 calls)
+[143/690] quality after-1 p063: complete passed=True (2.693s, 2 calls)
+[144/690] quality after-1 p065: complete passed=True (1.681s, 1 calls)
+[145/690] quality after-1 p064: complete passed=True (3.268s, 2 calls)
+[146/690] quality after-1 p066: complete passed=True (2.682s, 1 calls)
+[147/690] quality after-1 p067: complete passed=True (2.136s, 1 calls)
+[148/690] quality after-1 p069: complete passed=True (2.951s, 2 calls)
+[149/690] quality after-1 p068: complete passed=True (3.353s, 2 calls)
+[150/690] quality after-1 p070: complete passed=True (2.382s, 1 calls)
+[151/690] quality after-1 p071: complete passed=True (1.417s, 1 calls)
+[152/690] quality after-1 p073: complete passed=True (1.508s, 1 calls)
+[153/690] quality after-1 p074: complete passed=True (1.347s, 1 calls)
+[154/690] quality after-1 p072: complete passed=True (3.382s, 2 calls)
+[155/690] quality after-1 p075: complete passed=True (3.214s, 2 calls)
+[156/690] quality after-1 p077: complete passed=True (2.406s, 1 calls)
+[157/690] quality after-1 p076: complete passed=True (3.627s, 2 calls)
+[158/690] quality after-1 p078: complete passed=True (2.107s, 1 calls)
+[159/690] quality after-1 p079: complete passed=True (3.343s, 2 calls)
+[160/690] quality after-1 p081: complete passed=True (2.816s, 2 calls)
+[161/690] quality after-1 p080: complete passed=True (3.747s, 2 calls)
+[162/690] quality after-1 p082: complete passed=True (3.047s, 2 calls)
+[163/690] quality after-1 p083: complete passed=True (2.48s, 1 calls)
+[164/690] quality after-1 p084: complete passed=True (3.642s, 2 calls)
+[165/690] quality after-1 p085: complete passed=True (1.783s, 1 calls)
+[166/690] quality after-1 p086: complete passed=True (2.135s, 1 calls)
+[167/690] quality after-1 p088: complete passed=True (3.339s, 2 calls)
+[168/690] quality after-1 p089: complete passed=True (2.915s, 2 calls)
+[169/690] quality after-1 p087: complete passed=True (4.192s, 2 calls)
+[170/690] quality after-1 p090: complete passed=True (2.746s, 2 calls)
+[171/690] quality after-1 p092: complete passed=True (2.941s, 2 calls)
+[172/690] quality after-1 p091: complete passed=True (3.646s, 2 calls)
+[173/690] quality after-1 p094: complete passed=True (2.713s, 2 calls)
+[174/690] quality after-1 p095: complete passed=True (2.673s, 2 calls)
+[175/690] quality after-1 p093: complete passed=True (3.738s, 2 calls)
+[176/690] quality after-1 p097: complete passed=True (2.851s, 2 calls)
+[177/690] quality after-1 p098: complete passed=True (2.869s, 2 calls)
+[178/690] quality after-1 p096: complete passed=True (3.37s, 2 calls)
+[179/690] quality after-1 p100: complete passed=True (2.272s, 1 calls)
+[180/690] quality after-1 p101: complete passed=True (2.179s, 1 calls)
+[181/690] quality after-1 p099: complete passed=True (2.952s, 2 calls)
+[182/690] quality after-1 p102: complete passed=True (1.952s, 1 calls)
+[183/690] quality after-1 p104: complete passed=True (2.255s, 1 calls)
+[184/690] quality after-1 p105: complete passed=True (2.25s, 1 calls)
+[185/690] quality after-1 p106: complete passed=True (2.814s, 2 calls)
+[186/690] quality after-1 p107: complete passed=True (1.569s, 1 calls)
+[187/690] quality after-1 p108: complete passed=True (1.881s, 1 calls)
+[188/690] quality after-1 p103: complete passed=True (7.554s, 2 calls)
+[189/690] quality after-1 p109: complete passed=True (3.077s, 2 calls)
+[190/690] quality after-1 p110: complete passed=True (1.671s, 1 calls)
+[191/690] quality after-1 p111: complete passed=True (2.239s, 1 calls)
+[192/690] quality after-1 p113: complete passed=True (2.999s, 2 calls)
+[193/690] quality after-1 p112: complete passed=True (3.375s, 2 calls)
+[194/690] quality after-1 p114: complete passed=True (2.731s, 2 calls)
+[195/690] quality after-1 p116: complete passed=True (2.786s, 2 calls)
+[196/690] quality after-1 p115: complete passed=True (2.893s, 2 calls)
+[197/690] quality after-1 p117: complete passed=True (2.797s, 2 calls)
+[198/690] quality after-1 p119: complete passed=True (2.589s, 2 calls)
+[199/690] quality after-1 p118: complete passed=True (2.908s, 2 calls)
+[200/690] quality after-1 p120: complete passed=True (2.822s, 2 calls)
+[201/690] quality after-1 p123: complete passed=True (2.236s, 1 calls)
+[202/690] quality after-1 p121: complete passed=True (3.357s, 2 calls)
+[203/690] quality after-1 p122: complete passed=True (3.111s, 2 calls)
+[204/690] quality after-1 p124: complete passed=True (4.11s, 2 calls)
+[205/690] quality after-1 p126: complete passed=True (3.771s, 2 calls)
+[206/690] quality after-1 p125: complete passed=True (5.308s, 3 calls)
+[207/690] quality after-1 p128: complete passed=True (1.55s, 1 calls)
+[208/690] quality after-1 p127: complete passed=True (2.001s, 1 calls)
+[209/690] quality after-1 p129: complete passed=True (1.331s, 1 calls)
+[210/690] quality after-1 p130: complete passed=True (2.109s, 1 calls)
+[211/690] quality after-1 p131: complete passed=True (3.101s, 2 calls)
+[212/690] quality after-1 p132: complete passed=True (3.097s, 2 calls)
+[213/690] quality after-1 p133: complete passed=True (2.807s, 2 calls)
+[214/690] quality after-1 p134: complete passed=True (1.877s, 1 calls)
+[215/690] quality after-1 p135: complete passed=True (2.166s, 1 calls)
+[216/690] quality after-1 p137: complete passed=True (2.582s, 2 calls)
+[217/690] quality after-1 p136: complete passed=True (3.35s, 2 calls)
+[218/690] quality after-1 p138: complete passed=True (2.745s, 1 calls)
+[219/690] quality after-1 p140: complete passed=True (2.612s, 2 calls)
+[220/690] quality after-1 p141: complete passed=True (2.309s, 1 calls)
+[221/690] quality after-1 p139: complete passed=True (4.306s, 2 calls)
+[222/690] quality after-1 p143: complete passed=True (2.568s, 2 calls)
+[223/690] quality after-1 p142: complete passed=True (3.484s, 2 calls)
+[224/690] quality after-1 p144: complete passed=True (2.433s, 1 calls)
+[225/690] quality after-1 p147: complete passed=True (7.558s, 1 calls)
+[226/690] quality after-1 p146: complete passed=True (7.964s, 2 calls)
+[227/690] quality after-1 p145: complete passed=True (8.38s, 2 calls)
+[228/690] quality after-1 p148: complete passed=True (2.973s, 2 calls)
+[229/690] quality after-1 p149: complete passed=True (3.103s, 2 calls)
+[230/690] quality after-1 p150: complete passed=True (3.124s, 2 calls)
+   ✓ Parsed structured technical signals for AMZN
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured sentiment signals for AMZN
+[231/690] quality after-2 t02: complete passed=True (23.831s, 3 calls)
+   ✓ Parsed structured sentiment signals for AAPL
+[232/690] quality after-2 t01: complete passed=True (24.427s, 3 calls)
+   ✓ Parsed structured sentiment signals for GOOGL
+[233/690] quality after-2 t03: complete passed=True (26.833s, 3 calls)
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured sentiment signals for JPM
+[234/690] quality after-2 t04: complete passed=True (24.006s, 3 calls)
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured sentiment signals for META
+[235/690] quality after-2 t05: complete passed=True (24.993s, 3 calls)
+   ✓ Parsed structured sentiment signals for MSFT
+[236/690] quality after-2 t06: complete passed=True (28.291s, 3 calls)
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured sentiment signals for TSLA
+[237/690] quality after-2 t08: complete passed=True (24.418s, 3 calls)
+   ✓ Parsed structured sentiment signals for NVDA
+[238/690] quality after-2 t07: complete passed=True (25.807s, 3 calls)
+   ✓ Parsed structured sentiment signals for WMT
+[239/690] quality after-2 t09: complete passed=True (23.681s, 3 calls)
+   ✓ Parsed structured technical signals for XOM
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured technical signals for AMZN
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured fundamental signals for XOM
+   ✓ Parsed structured sentiment signals for AAPL
+[240/690] quality after-2 t11: complete passed=True (23.323s, 3 calls)
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured sentiment signals for XOM
+[241/690] quality after-2 t10: complete passed=True (24.182s, 3 calls)
+   ✓ Parsed structured sentiment signals for AMZN
+[242/690] quality after-2 t12: complete passed=True (27.103s, 3 calls)
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured sentiment signals for JPM
+[243/690] quality after-2 t14: complete passed=True (26.17s, 3 calls)
+   ✓ Parsed structured sentiment signals for GOOGL
+[244/690] quality after-2 t13: complete passed=True (27.576s, 3 calls)
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured sentiment signals for META
+[245/690] quality after-2 t15: complete passed=True (25.347s, 3 calls)
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured sentiment signals for NVDA
+[246/690] quality after-2 t17: complete passed=True (25.561s, 3 calls)
+   ✓ Parsed structured sentiment signals for MSFT
+[247/690] quality after-2 t16: complete passed=True (27.404s, 3 calls)
+   ✓ Parsed structured sentiment signals for TSLA
+[248/690] quality after-2 t18: complete passed=True (25.137s, 3 calls)
+Comparing 2 stocks...
+  Analyzing AAPL...
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured technical signals for XOM
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured fundamental signals for XOM
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured sentiment signals for WMT
+[249/690] quality after-2 t19: complete passed=True (25.041s, 3 calls)
+Comparing 2 stocks...
+  Analyzing AMZN...
+   ✓ Parsed structured sentiment signals for XOM
+[250/690] quality after-2 t20: complete passed=True (25.168s, 3 calls)
+Comparing 2 stocks...
+  Analyzing JPM...
+   ✓ Parsed structured sentiment signals for AAPL
+  Analyzing MSFT...
+   ✓ Parsed structured technical signals for AMZN
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured sentiment signals for AMZN
+  Analyzing GOOGL...
+   ✓ Parsed structured sentiment signals for JPM
+  Analyzing WMT...
+   ✓ Parsed structured sentiment signals for MSFT
+[251/690] quality after-2 t21: complete passed=True (49.859s, 6 calls)
+Comparing 2 stocks...
+  Analyzing GOOGL...
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured sentiment signals for WMT
+[252/690] quality after-2 t23: complete passed=True (47.149s, 6 calls)
+Comparing 2 stocks...
+  Analyzing NVDA...
+   ✓ Parsed structured sentiment signals for GOOGL
+[253/690] quality after-2 t22: complete passed=True (49.922s, 6 calls)
+Comparing 2 stocks...
+  Analyzing WMT...
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured sentiment signals for GOOGL
+  Analyzing META...
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured sentiment signals for WMT
+  Analyzing AMZN...
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured sentiment signals for NVDA
+  Analyzing TSLA...
+   ✓ Parsed structured technical signals for AMZN
+   ✓ Parsed structured sentiment signals for META
+[254/690] quality after-2 t24: complete passed=True (51.067s, 6 calls)
+Comparing 2 stocks...
+  Analyzing XOM...
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured technical signals for XOM
+⚠️  WARNING: Analysis for TSLA only mentions ticker 1 times!
+   First 200 chars: {
+  "ticker": "TSLA",
+  "company_name": "Tesla, Inc.",
+  "llm_analysis": {
+    "valuation_verdict": {
+      "signal": "Extremely Overvalued",
+      "confidence": "High",
+      "reasoning": "Tesla trad
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured sentiment signals for AMZN
+[255/690] quality after-2 t26: complete passed=True (47.592s, 6 calls)
+Comparing 2 stocks...
+  Analyzing TSLA...
+   ✓ Parsed structured fundamental signals for XOM
+   ✓ Parsed structured sentiment signals for TSLA
+[256/690] quality after-2 t25: complete passed=True (54.225s, 6 calls)
+Comparing 2 stocks...
+  Analyzing MSFT...
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured sentiment signals for XOM
+  Analyzing JPM...
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured sentiment signals for TSLA
+  Analyzing AAPL...
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured sentiment signals for MSFT
+  Analyzing NVDA...
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured sentiment signals for JPM
+[257/690] quality after-2 t27: complete passed=True (51.083s, 6 calls)
+Comparing 2 stocks...
+  Analyzing META...
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured sentiment signals for AAPL
+[258/690] quality after-2 t28: complete passed=True (49.719s, 6 calls)
+Gathering data for AAPL...
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured sentiment signals for NVDA
+[259/690] quality after-2 t29: complete passed=True (51.861s, 6 calls)
+Gathering data for AMZN...
+   ⚠ Could not parse JSON from technical for_synthesis, using raw text
+   ✓ Parsed structured sentiment signals for META
+  Analyzing XOM...
+   ✓ Parsed structured technical signals for AMZN
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured technical signals for XOM
+   ✓ Parsed structured sentiment signals for AAPL
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured fundamental signals for AMZN
+
+🔍 AAPL: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: AAPL presents a classic cross-domain conflict — high quality fundamentals (High confidence) versus Overvalued verdict with an analyst target below the current price, plus bearish sentiment — requiring deeper analysis to weigh valuation risk against elite profitability and accelerating growth before synthesizing a Buy signal at only 61.5/100.
+
+   Fetching detailed fundamental analysis for: AAPL (attempt 1)
+   ✓ Parsed structured fundamental signals for XOM
+   ✓ Parsed structured sentiment signals for AMZN
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured sentiment signals for XOM
+[260/690] quality after-2 t30: complete passed=True (48.711s, 6 calls)
+Gathering data for GOOGL...
+
+🔍 AMZN: LLM requesting detailed TECHNICAL analysis
+   Reason: AMZN is trading at a critical inflection point, pinned between SMA20/SMA50 support ($254.81) and EMA12 resistance ($260.72) in a non-trending regime (ADX <15) with negative recent momentum, so resolving whether support holds or breaks warrants deeper technical scrutiny.
+
+   Fetching detailed technical analysis for: AMZN (attempt 1)
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Detailed technical analysis validated for AMZN
+   ✓ Detailed fundamental analysis validated for AAPL
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured sentiment signals for GOOGL
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 GOOGL: LLM requesting detailed TECHNICAL analysis
+   Reason: GOOGL presents a classic conflict of a strongly entrenched downtrend (ADX 49) versus deeply oversold momentum (RSI 27) with an early MACD histogram reversal, putting price near critical support at $260 and testing whether a mean-reversion bounce or trend continuation is imminent.
+
+   Fetching detailed technical analysis for: GOOGL (attempt 1)
+[261/690] quality after-2 t32: complete passed=False (62.663s, 6 calls)
+Gathering data for JPM...
+[262/690] quality after-2 t31: complete passed=True (72.148s, 6 calls)
+Gathering data for META...
+   ✓ Detailed technical analysis validated for GOOGL
+
+🔍 GOOGL: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Structured signals sufficient
+
+   Fetching detailed fundamental analysis for: GOOGL (attempt 1)
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured fundamental signals for META
+   ✓ Detailed fundamental analysis validated for GOOGL
+   ✓ Parsed structured sentiment signals for JPM
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured sentiment signals for META
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 JPM: LLM requesting detailed TECHNICAL analysis
+   Reason: JPM is sitting directly on its key support level ($328.54 lower Bollinger Band) with price just below the SMA20/SMA50 confluence at $339, creating a critical near-term inflection between downside continuation to $320 and a mean-reversion bounce that warrants detailed analysis.
+
+   Fetching detailed technical analysis for: JPM (attempt 1)
+
+🔍 META: LLM requesting detailed TECHNICAL analysis
+   Reason: META sits at a critical inflection point testing basing attempt with clear trigger levels ($629 reclaim vs $588 breakdown), and the internal conflict between a strong downtrend (ADX 37) and fading bearish momentum (positive MACD histogram) requires deeper chart analysis to time entry.
+
+   Fetching detailed technical analysis for: META (attempt 1)
+   ✓ Detailed technical analysis validated for META
+   ✓ Detailed technical analysis validated for JPM
+[263/690] quality after-2 t33: complete passed=False (85.515s, 7 calls)
+Gathering data for MSFT...
+   ✓ Parsed structured technical signals for MSFT
+[264/690] quality after-2 t35: complete passed=True (60.995s, 6 calls)
+Gathering data for NVDA...
+[265/690] quality after-2 t34: complete passed=True (66.24s, 6 calls)
+Gathering data for TSLA...
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured sentiment signals for MSFT
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 MSFT: LLM requesting detailed TECHNICAL analysis
+   Reason: MSFT is trading just above the lower Bollinger Band at $504.52 near the critical $495 support level, creating a decisive inflection point where entry timing and bounce-or-breakdown resolution materially affect the recommendation.
+
+   Fetching detailed technical analysis for: MSFT (attempt 1)
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured sentiment signals for TSLA
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Detailed technical analysis validated for MSFT
+   ✓ Parsed structured sentiment signals for NVDA
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 TSLA: LLM requesting detailed TECHNICAL analysis
+   Reason: TSLA is a high-volatility stock trading in a directionless range directly between key levels (SMA50 support at $375.49 and SMA20 resistance at $386.26) with fading volume, so detailed price action analysis is needed to assess breakout/breakdown risk before synthesizing.
+
+   Fetching detailed technical analysis for: TSLA (attempt 1)
+
+🔍 NVDA: LLM requesting detailed TECHNICAL analysis
+   Reason: NVDA shows extreme cross-domain conflict — deeply bearish technicals (RSI 16, ADX 67, price below lower Bollinger band with 2.5x distribution volume) against bullish fundamentals and sentiment — creating a potential capitulation/inflection point at key support ($147) where timing nuance is critical.
+
+   Fetching detailed technical analysis for: NVDA (attempt 1)
+   ✓ Detailed technical analysis validated for TSLA
+
+🔍 TSLA: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: TSLA's fundamental signals are internally conflicting (extreme 396x overvaluation and declining earnings vs. strong balance sheet and cash conversion) and clash with near-neutral technicals and sentiment, requiring detailed analysis to weigh bull/bear scenarios for a high-conviction synthesis.
+
+   Fetching detailed fundamental analysis for: TSLA (attempt 1)
+   ✓ Detailed technical analysis validated for NVDA
+
+🔍 NVDA: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: The fundamentals contain internal tension — a medium-confidence "undervalued" call (PEG 0.19, forward P/E 9.8x) alongside 17.4x P/S, beta 2.25, and AI capex concentration risk — plus a major cross-domain disconnect with strongly bearish technicals that warrants deeper validation before endorsing a Buy at 55% confidence.
+
+   Fetching detailed fundamental analysis for: NVDA (attempt 1)
+[266/690] quality after-2 t36: complete passed=True (65.34s, 6 calls)
+Gathering data for WMT...
+   ✓ Detailed fundamental analysis validated for TSLA
+   ✓ Parsed structured technical signals for WMT
+   ✓ Detailed fundamental analysis validated for NVDA
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured sentiment signals for WMT
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 WMT: LLM requesting detailed TECHNICAL analysis
+   Reason: Internal conflict between a strongly bullish trend (ADX 59.9, price above rising SMAs) and deteriorating momentum (RSI near overbought, negative MACD histogram, declining volume) plus proximity to key levels ($124.20/$131.49) warrants detailed timing analysis.
+
+   Fetching detailed technical analysis for: WMT (attempt 1)
+[267/690] quality after-2 t38: complete passed=True (85.274s, 7 calls)
+Gathering data for XOM...
+   ✓ Detailed technical analysis validated for WMT
+[268/690] quality after-2 t37: complete passed=True (90.683s, 7 calls)
+   ✓ Parsed structured technical signals for XOM
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured fundamental signals for XOM
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured sentiment signals for XOM
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured sentiment signals for AAPL
+[269/690] quality after-2 t41: complete passed=True (24.04s, 3 calls)
+[270/690] quality after-2 t42: complete passed=True (0.003s, 0 calls)
+Comparing 2 stocks...
+  Analyzing NVDA...
+[271/690] quality after-2 t39: complete passed=True (63.243s, 6 calls)
+
+🔍 XOM: LLM requesting detailed TECHNICAL analysis
+   Reason: XOM sits at a critical inflection point, testing SMA-50 resistance ($168.64) with an oversold RSI at 32 during a strong downtrend, so the resolution of this countertrend bounce near key levels warrants detailed analysis before synthesis.
+
+   Fetching detailed technical analysis for: XOM (attempt 1)
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured fundamental signals for XOM
+   ✓ Detailed technical analysis validated for XOM
+   ✓ Parsed structured sentiment signals for XOM
+[272/690] quality after-2 t44: complete passed=True (15.194s, 2 calls)
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured sentiment signals for NVDA
+  Analyzing NVDA...
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured sentiment signals for JPM
+[273/690] quality after-2 t45: complete passed=True (16.47s, 2 calls)
+   ✓ Parsed structured technical signals for NVDA
+[274/690] quality after-2 t40: complete passed=True (64.164s, 6 calls)
+Gathering data for ZZQINVALID...
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured sentiment signals for ZZQINVALID
+[275/690] quality after-2 t47: complete passed=True (4.285s, 1 calls)
+Gathering data for AMZN...
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured sentiment signals for AMZN
+[276/690] quality after-2 t48: complete passed=True (6.862s, 1 calls)
+Gathering data for GOOGL...
+   ✓ Parsed structured sentiment signals for NVDA
+[277/690] quality after-2 t43: complete passed=False (50.102s, 6 calls)
+Gathering data for WMT...
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured sentiment signals for WMT
+[278/690] quality after-2 t46: complete passed=True (24.869s, 3 calls)
+Comparing 3 stocks...
+  Analyzing AAPL...
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured sentiment signals for GOOGL
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured sentiment signals for WMT
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured fundamental signals for AAPL
+
+🔍 WMT: LLM requesting detailed TECHNICAL analysis
+   Reason: WMT shows a clear internal conflict — strong bullish trend (ADX 59.9) versus overbought RSI, negative MACD histogram, and declining volume — while an 8.2% 20-day advance leaves price extended near key resistance, making timing nuance critical.
+
+   Fetching detailed technical analysis for: WMT (attempt 1)
+
+🔍 GOOGL: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Structured signals sufficient
+
+   Fetching detailed fundamental analysis for: GOOGL (attempt 1)
+   ✓ Parsed structured sentiment signals for AAPL
+  Analyzing MSFT...
+   ✓ Detailed technical analysis validated for WMT
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Detailed fundamental analysis validated for GOOGL
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured sentiment signals for MSFT
+  Analyzing NVDA...
+[279/690] quality after-2 t50: complete passed=True (60.478s, 6 calls)
+Comparing 3 stocks...
+  Analyzing AMZN...
+   ✓ Parsed structured technical signals for AMZN
+[280/690] quality after-2 t49: complete passed=True (72.048s, 6 calls)
+Comparing 3 stocks...
+  Analyzing JPM...
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured sentiment signals for AMZN
+  Analyzing WMT...
+   ✓ Parsed structured sentiment signals for NVDA
+[281/690] quality after-2 t51: complete passed=True (79.446s, 9 calls)
+Comparing 3 stocks...
+  Analyzing GOOGL...
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured sentiment signals for JPM
+  Analyzing XOM...
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured technical signals for XOM
+   ✓ Parsed structured sentiment signals for WMT
+  Analyzing TSLA...
+   ✓ Parsed structured sentiment signals for GOOGL
+  Analyzing META...
+   ✓ Parsed structured fundamental signals for XOM
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured sentiment signals for XOM
+  Analyzing WMT...
+⚠️  WARNING: Analysis for TSLA only mentions ticker 1 times!
+   First 200 chars: ```json
+{
+  "ticker": "TSLA",
+  "company_name": "Tesla, Inc.",
+  "llm_analysis": {
+    "valuation_verdict": {
+      "signal": "Extremely Overvalued",
+      "confidence": "High",
+      "reasoning": "Te
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured sentiment signals for TSLA
+[282/690] quality after-2 t52: complete passed=True (73.577s, 9 calls)
+Comparing 3 stocks...
+  Analyzing NVDA...
+   ✓ Parsed structured sentiment signals for META
+  Analyzing AMZN...
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured technical signals for AMZN
+   ✓ Parsed structured sentiment signals for WMT
+[283/690] quality after-2 t53: complete passed=True (78.684s, 9 calls)
+Comparing 3 stocks...
+  Analyzing MSFT...
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured sentiment signals for AMZN
+[284/690] quality after-2 t54: complete passed=True (72.573s, 9 calls)
+Comparing 3 stocks...
+  Analyzing XOM...
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured sentiment signals for NVDA
+  Analyzing TSLA...
+   ✓ Parsed structured technical signals for XOM
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured sentiment signals for MSFT
+  Analyzing GOOGL...
+   ✓ Parsed structured fundamental signals for XOM
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured sentiment signals for XOM
+  Analyzing TSLA...
+   ✓ Parsed structured sentiment signals for TSLA
+  Analyzing META...
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured sentiment signals for GOOGL
+  Analyzing AAPL...
+   ✓ Parsed structured sentiment signals for TSLA
+  Analyzing JPM...
+   ✓ Parsed structured sentiment signals for META
+[285/690] quality after-2 t55: complete passed=True (74.66s, 9 calls)
+Comparing 3 stocks...
+  Analyzing META...
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured sentiment signals for AAPL
+[286/690] quality after-2 t56: complete passed=True (80.12s, 9 calls)
+Comparing 3 stocks...
+  Analyzing AMZN...
+   ✓ Parsed structured sentiment signals for META
+  Analyzing AAPL...
+   ✓ Parsed structured sentiment signals for JPM
+[287/690] quality after-2 t57: complete passed=True (74.597s, 9 calls)
+Comparing 3 stocks...
+  Analyzing GOOGL...
+   ✓ Parsed structured technical signals for AMZN
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured sentiment signals for AMZN
+  Analyzing NVDA...
+   ✓ Parsed structured sentiment signals for GOOGL
+  Analyzing XOM...
+   ✓ Parsed structured sentiment signals for AAPL
+  Analyzing WMT...
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured technical signals for XOM
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured fundamental signals for XOM
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured sentiment signals for NVDA
+  Analyzing JPM...
+   ✓ Parsed structured sentiment signals for WMT
+[288/690] quality after-2 t58: complete passed=True (74.66s, 9 calls)
+   ✓ Parsed structured sentiment signals for XOM
+  Analyzing MSFT...
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured sentiment signals for JPM
+[289/690] quality after-2 t59: complete passed=True (76.853s, 9 calls)
+   ✓ Parsed structured sentiment signals for MSFT
+[290/690] quality after-2 t60: complete passed=True (73.775s, 9 calls)
+   ✓ Parsed structured sentiment signals for MSFT
+[291/690] quality after-2 t61: complete passed=True (25.881s, 3 calls)
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured sentiment signals for NVDA
+[292/690] quality after-2 t62: complete passed=True (26.158s, 3 calls)
+   ✓ Parsed structured sentiment signals for TSLA
+[293/690] quality after-2 t63: complete passed=True (26.165s, 3 calls)
+   ✓ Parsed structured sentiment signals for META
+[294/690] quality after-2 t64: complete passed=True (25.989s, 3 calls)
+[295/690] quality after-2 t67: complete passed=True (0.001s, 0 calls)
+[296/690] quality after-2 t68: complete passed=True (0.001s, 0 calls)
+[297/690] quality after-2 t69: complete passed=True (0.001s, 0 calls)
+[298/690] quality after-2 t70: complete passed=True (0.001s, 0 calls)
+Gathering data for QQQZZ...
+   ✓ Parsed structured sentiment signals for QQQZZ
+[299/690] quality after-2 t71: complete passed=True (4.087s, 1 calls)
+Gathering data for NOTAREALCO...
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured sentiment signals for NOTAREALCO
+[300/690] quality after-2 t72: complete passed=True (5.399s, 1 calls)
+Gathering data for XYZ123...
+   ✓ Parsed structured sentiment signals for XYZ123
+[301/690] quality after-2 t73: complete passed=True (4.608s, 1 calls)
+Gathering data for MSFT...
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured sentiment signals for GOOGL
+[302/690] quality after-2 t65: complete passed=True (26.718s, 3 calls)
+Gathering data for NVDA...
+   ✓ Parsed structured sentiment signals for JPM
+[303/690] quality after-2 t66: complete passed=True (26.81s, 3 calls)
+Gathering data for TSLA...
+   ✓ Parsed structured sentiment signals for MSFT
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured technical signals for NVDA
+
+🔍 MSFT: LLM requesting detailed TECHNICAL analysis
+   Reason: MSFT sits at a critical inflection point, testing the Bollinger lower band support (~$504.52) just below its broken 50-day SMA with internal signal tension between bearish trend and fading selling pressure/low-volume decline that warrants deeper analysis before synthesizing.
+
+   Fetching detailed technical analysis for: MSFT (attempt 1)
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured sentiment signals for NVDA
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured sentiment signals for TSLA
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 NVDA: LLM requesting detailed TECHNICAL analysis
+   Reason: NVDA shows conflicting internal signals — a strong bearish trend with institutional distribution versus capitulation-level oversold momentum (RSI 16.3) and a squeeze risk at the critical $147.20 support level — requiring nuanced price-action analysis before timing any recommendation.
+
+   Fetching detailed technical analysis for: NVDA (attempt 1)
+   ✓ Detailed technical analysis validated for MSFT
+
+🔍 MSFT: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Structured signals sufficient
+
+   Fetching detailed fundamental analysis for: MSFT (attempt 1)
+
+🔍 TSLA: LLM requesting detailed TECHNICAL analysis
+   Reason: TSLA is trading at a critical inflection point between SMA(50) support at $375 and SMA(20) resistance at $386 with high volatility (4.6% ATR), weak ADX prone to whipsaws, and internally mixed trend/momentum/volume signals, so nuanced price-action analysis is needed before the breakout/breakdown resolves.
+
+   Fetching detailed technical analysis for: TSLA (attempt 1)
+   ✓ Detailed technical analysis validated for NVDA
+
+🔍 NVDA: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: With no fundamental data available (score defaulted to 50/100) while technicals and sentiment diverge sharply, detailed fundamental analysis is essential to establish whether the earnings-beat-driven AI demand story supports the valuation despite the technical breakdown.
+
+   Fetching detailed fundamental analysis for: NVDA (attempt 1)
+   ✓ Detailed technical analysis validated for TSLA
+
+🔍 TSLA: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Fundamental data is entirely unavailable (placeholder score of 50.0 reflects no information), so a detailed fundamental attempt is required to fill this critical gap before synthesizing a recommendation on a $380 stock with valuation-skew risk.
+
+   Fetching detailed fundamental analysis for: TSLA (attempt 1)
+   ✓ Detailed fundamental analysis validated for MSFT
+   ✓ Detailed fundamental analysis validated for NVDA
+   ✓ Detailed fundamental analysis validated for TSLA
+[304/690] quality after-2 t74: complete passed=True (72.885s, 6 calls)
+Gathering data for META...
+   ✓ Parsed structured sentiment signals for META
+[305/690] quality after-2 t77: complete passed=True (5.873s, 1 calls)
+Gathering data for JPM...
+[306/690] quality after-2 t75: complete passed=True (70.642s, 6 calls)
+Gathering data for NVDA...
+[307/690] quality after-2 t76: complete passed=True (70.95s, 6 calls)
+Gathering data for TSLA...
+   ✓ Parsed structured sentiment signals for JPM
+[308/690] quality after-2 t78: complete passed=True (7.349s, 1 calls)
+   ✓ Parsed structured sentiment signals for NVDA
+[309/690] quality after-2 t79: complete passed=True (7.844s, 1 calls)
+[310/690] quality after-2 p001: complete passed=True (3.329s, 2 calls)
+   ✓ Parsed structured sentiment signals for TSLA
+[311/690] quality after-2 t80: complete passed=True (8.462s, 1 calls)
+[312/690] quality after-2 p002: complete passed=True (2.824s, 2 calls)
+[313/690] quality after-2 p003: complete passed=True (3.103s, 2 calls)
+[314/690] quality after-2 p004: complete passed=True (3.005s, 2 calls)
+[315/690] quality after-2 p005: complete passed=True (3.081s, 2 calls)
+[316/690] quality after-2 p006: complete passed=True (2.734s, 2 calls)
+[317/690] quality after-2 p007: complete passed=True (3.083s, 2 calls)
+[318/690] quality after-2 p008: complete passed=True (2.823s, 2 calls)
+[319/690] quality after-2 p009: complete passed=True (2.827s, 2 calls)
+[320/690] quality after-2 p010: complete passed=True (3.247s, 2 calls)
+[321/690] quality after-2 p012: complete passed=True (2.421s, 1 calls)
+[322/690] quality after-2 p011: complete passed=True (4.263s, 2 calls)
+[323/690] quality after-2 p013: complete passed=True (2.447s, 1 calls)
+[324/690] quality after-2 p014: complete passed=True (3.294s, 2 calls)
+[325/690] quality after-2 p015: complete passed=True (2.987s, 2 calls)
+[326/690] quality after-2 p016: complete passed=True (2.717s, 1 calls)
+[327/690] quality after-2 p018: complete passed=True (1.394s, 1 calls)
+[328/690] quality after-2 p017: complete passed=True (3.11s, 2 calls)
+[329/690] quality after-2 p020: complete passed=True (1.404s, 1 calls)
+[330/690] quality after-2 p019: complete passed=True (3.651s, 2 calls)
+[331/690] quality after-2 p021: complete passed=True (3.284s, 2 calls)
+[332/690] quality after-2 p023: complete passed=True (2.062s, 1 calls)
+[333/690] quality after-2 p022: complete passed=False (4.276s, 2 calls)
+[334/690] quality after-2 p024: complete passed=True (2.283s, 1 calls)
+[335/690] quality after-2 p025: complete passed=True (3.884s, 2 calls)
+[336/690] quality after-2 p026: complete passed=True (3.676s, 2 calls)
+[337/690] quality after-2 p027: complete passed=True (3.655s, 2 calls)
+[338/690] quality after-2 p028: complete passed=True (2.757s, 2 calls)
+[339/690] quality after-2 p029: complete passed=True (2.698s, 2 calls)
+[340/690] quality after-2 p030: complete passed=True (2.696s, 2 calls)
+[341/690] quality after-2 p031: complete passed=True (2.827s, 2 calls)
+[342/690] quality after-2 p032: complete passed=True (2.871s, 2 calls)
+[343/690] quality after-2 p033: complete passed=True (2.769s, 2 calls)
+[344/690] quality after-2 p035: complete passed=True (2.674s, 2 calls)
+[345/690] quality after-2 p034: complete passed=True (3.075s, 2 calls)
+[346/690] quality after-2 p036: complete passed=True (2.755s, 2 calls)
+[347/690] quality after-2 p039: complete passed=True (2.067s, 1 calls)
+[348/690] quality after-2 p037: complete passed=True (3.18s, 2 calls)
+[349/690] quality after-2 p038: complete passed=True (4.873s, 2 calls)
+[350/690] quality after-2 p040: complete passed=True (2.761s, 1 calls)
+[351/690] quality after-2 p041: complete passed=True (3.644s, 2 calls)
+[352/690] quality after-2 p043: complete passed=True (2.257s, 1 calls)
+[353/690] quality after-2 p042: complete passed=True (2.917s, 2 calls)
+[354/690] quality after-2 p045: complete passed=True (1.484s, 1 calls)
+[355/690] quality after-2 p046: complete passed=True (1.824s, 1 calls)
+[356/690] quality after-2 p044: complete passed=True (3.437s, 2 calls)
+[357/690] quality after-2 p047: complete passed=True (2.16s, 1 calls)
+[358/690] quality after-2 p048: complete passed=True (3.272s, 2 calls)
+[359/690] quality after-2 p050: complete passed=True (2.077s, 1 calls)
+[360/690] quality after-2 p049: complete passed=True (4.08s, 2 calls)
+[361/690] quality after-2 p051: complete passed=True (2.351s, 1 calls)
+[362/690] quality after-2 p053: complete passed=True (2.505s, 2 calls)
+[363/690] quality after-2 p052: complete passed=True (3.428s, 2 calls)
+[364/690] quality after-2 p054: complete passed=True (3.174s, 2 calls)
+[365/690] quality after-2 p056: complete passed=True (2.496s, 2 calls)
+[366/690] quality after-2 p055: complete passed=True (2.972s, 2 calls)
+[367/690] quality after-2 p057: complete passed=True (2.773s, 2 calls)
+[368/690] quality after-2 p058: complete passed=True (2.726s, 2 calls)
+[369/690] quality after-2 p059: complete passed=True (2.645s, 2 calls)
+[370/690] quality after-2 p060: complete passed=True (2.899s, 2 calls)
+[371/690] quality after-2 p061: complete passed=True (2.645s, 2 calls)
+[372/690] quality after-2 p062: complete passed=True (2.915s, 2 calls)
+[373/690] quality after-2 p063: complete passed=True (2.577s, 2 calls)
+[374/690] quality after-2 p065: complete passed=True (1.734s, 1 calls)
+[375/690] quality after-2 p064: complete passed=True (3.308s, 2 calls)
+[376/690] quality after-2 p066: complete passed=True (2.204s, 1 calls)
+[377/690] quality after-2 p067: complete passed=True (2.018s, 1 calls)
+[378/690] quality after-2 p070: complete passed=True (2.123s, 1 calls)
+[379/690] quality after-2 p068: complete passed=True (3.541s, 2 calls)
+[380/690] quality after-2 p069: complete passed=True (3.157s, 2 calls)
+[381/690] quality after-2 p071: complete passed=True (1.732s, 1 calls)
+[382/690] quality after-2 p072: complete passed=True (1.388s, 1 calls)
+[383/690] quality after-2 p073: complete passed=True (1.606s, 1 calls)
+[384/690] quality after-2 p075: complete passed=False (3.337s, 2 calls)
+[385/690] quality after-2 p074: complete passed=True (3.561s, 2 calls)
+[386/690] quality after-2 p076: complete passed=True (3.743s, 2 calls)
+[387/690] quality after-2 p077: complete passed=True (1.766s, 1 calls)
+[388/690] quality after-2 p078: complete passed=True (2.028s, 1 calls)
+[389/690] quality after-2 p079: complete passed=True (3.103s, 2 calls)
+[390/690] quality after-2 p080: complete passed=True (2.755s, 2 calls)
+[391/690] quality after-2 p081: complete passed=True (3.346s, 2 calls)
+[392/690] quality after-2 p083: complete passed=True (2.591s, 1 calls)
+[393/690] quality after-2 p082: complete passed=True (3.064s, 2 calls)
+[394/690] quality after-2 p084: complete passed=True (3.467s, 2 calls)
+[395/690] quality after-2 p085: complete passed=True (1.959s, 1 calls)
+[396/690] quality after-2 p086: complete passed=True (2.39s, 1 calls)
+[397/690] quality after-2 p088: complete passed=True (2.571s, 2 calls)
+[398/690] quality after-2 p087: complete passed=True (3.301s, 2 calls)
+[399/690] quality after-2 p089: complete passed=True (3.066s, 2 calls)
+[400/690] quality after-2 p090: complete passed=True (2.999s, 2 calls)
+[401/690] quality after-2 p091: complete passed=True (2.87s, 2 calls)
+[402/690] quality after-2 p092: complete passed=True (2.805s, 2 calls)
+[403/690] quality after-2 p093: complete passed=True (2.874s, 2 calls)
+[404/690] quality after-2 p094: complete passed=True (2.764s, 2 calls)
+[405/690] quality after-2 p095: complete passed=True (2.749s, 2 calls)
+[406/690] quality after-2 p096: complete passed=True (2.707s, 2 calls)
+[407/690] quality after-2 p097: complete passed=True (3.346s, 2 calls)
+[408/690] quality after-2 p098: complete passed=True (3.19s, 2 calls)
+[409/690] quality after-2 p099: complete passed=True (3.068s, 2 calls)
+[410/690] quality after-2 p101: complete passed=True (2.263s, 1 calls)
+[411/690] quality after-2 p100: complete passed=True (4.0s, 2 calls)
+[412/690] quality after-2 p102: complete passed=True (2.11s, 1 calls)
+[413/690] quality after-2 p103: complete passed=True (3.076s, 2 calls)
+[414/690] quality after-2 p104: complete passed=True (2.85s, 1 calls)
+[415/690] quality after-2 p106: complete passed=True (1.428s, 1 calls)
+[416/690] quality after-2 p105: complete passed=True (3.29s, 2 calls)
+[417/690] quality after-2 p108: complete passed=True (2.402s, 1 calls)
+[418/690] quality after-2 p107: complete passed=True (3.304s, 2 calls)
+[419/690] quality after-2 p109: complete passed=True (3.062s, 2 calls)
+[420/690] quality after-2 p110: complete passed=True (1.804s, 1 calls)
+[421/690] quality after-2 p111: complete passed=True (2.159s, 1 calls)
+[422/690] quality after-2 p113: complete passed=True (3.06s, 2 calls)
+[423/690] quality after-2 p112: complete passed=True (3.9s, 2 calls)
+[424/690] quality after-2 p114: complete passed=True (2.701s, 2 calls)
+[425/690] quality after-2 p115: complete passed=True (2.856s, 2 calls)
+[426/690] quality after-2 p116: complete passed=True (3.105s, 2 calls)
+[427/690] quality after-2 p117: complete passed=True (3.024s, 2 calls)
+[428/690] quality after-2 p118: complete passed=True (2.669s, 2 calls)
+[429/690] quality after-2 p119: complete passed=True (2.781s, 2 calls)
+[430/690] quality after-2 p120: complete passed=True (2.952s, 2 calls)
+[431/690] quality after-2 p121: complete passed=True (3.099s, 2 calls)
+[432/690] quality after-2 p123: complete passed=False (2.727s, 1 calls)
+[433/690] quality after-2 p122: complete passed=True (4.565s, 2 calls)
+[434/690] quality after-2 p124: complete passed=True (1.954s, 1 calls)
+[435/690] quality after-2 p125: complete passed=True (3.081s, 2 calls)
+[436/690] quality after-2 p127: complete passed=True (2.364s, 1 calls)
+[437/690] quality after-2 p126: complete passed=True (3.17s, 2 calls)
+[438/690] quality after-2 p129: complete passed=True (1.608s, 1 calls)
+[439/690] quality after-2 p128: complete passed=True (2.141s, 1 calls)
+[440/690] quality after-2 p130: complete passed=True (1.806s, 1 calls)
+[441/690] quality after-2 p132: complete passed=True (3.003s, 2 calls)
+[442/690] quality after-2 p131: complete passed=True (3.32s, 2 calls)
+[443/690] quality after-2 p134: complete passed=True (1.697s, 1 calls)
+[444/690] quality after-2 p135: complete passed=True (2.233s, 1 calls)
+[445/690] quality after-2 p133: complete passed=True (4.751s, 2 calls)
+[446/690] quality after-2 p136: complete passed=True (3.244s, 2 calls)
+[447/690] quality after-2 p137: complete passed=True (2.811s, 2 calls)
+[448/690] quality after-2 p138: complete passed=True (2.649s, 1 calls)
+[449/690] quality after-2 p140: complete passed=True (2.629s, 2 calls)
+[450/690] quality after-2 p141: complete passed=True (2.652s, 1 calls)
+[451/690] quality after-2 p139: complete passed=True (4.329s, 2 calls)
+[452/690] quality after-2 p143: complete passed=True (2.738s, 2 calls)
+[453/690] quality after-2 p144: complete passed=True (2.844s, 1 calls)
+[454/690] quality after-2 p142: complete passed=True (4.659s, 2 calls)
+[455/690] quality after-2 p145: complete passed=True (4.842s, 2 calls)
+[456/690] quality after-2 p146: complete passed=True (3.658s, 2 calls)
+[457/690] quality after-2 p147: complete passed=True (3.337s, 1 calls)
+[458/690] quality after-2 p148: complete passed=True (3.31s, 2 calls)
+[459/690] quality after-2 p149: complete passed=True (3.137s, 2 calls)
+[460/690] quality after-2 p150: complete passed=True (6.311s, 3 calls)
+   ✓ Parsed structured technical signals for AMZN
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured sentiment signals for AMZN
+[461/690] quality after-3 t02: complete passed=True (25.033s, 3 calls)
+   ✓ Parsed structured sentiment signals for AAPL
+[462/690] quality after-3 t01: complete passed=True (26.948s, 3 calls)
+   ✓ Parsed structured sentiment signals for GOOGL
+[463/690] quality after-3 t03: complete passed=True (24.813s, 3 calls)
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured sentiment signals for JPM
+[464/690] quality after-3 t04: complete passed=True (25.18s, 3 calls)
+   ✓ Parsed structured sentiment signals for META
+[465/690] quality after-3 t05: complete passed=True (24.431s, 3 calls)
+   ✓ Parsed structured sentiment signals for MSFT
+[466/690] quality after-3 t06: complete passed=True (27.291s, 3 calls)
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured sentiment signals for NVDA
+[467/690] quality after-3 t07: complete passed=True (26.205s, 3 calls)
+   ✓ Parsed structured sentiment signals for TSLA
+[468/690] quality after-3 t08: complete passed=True (25.382s, 3 calls)
+   ✓ Parsed structured sentiment signals for WMT
+[469/690] quality after-3 t09: complete passed=True (23.051s, 3 calls)
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured technical signals for XOM
+   ✓ Parsed structured technical signals for AMZN
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured fundamental signals for XOM
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured sentiment signals for AAPL
+[470/690] quality after-3 t11: complete passed=True (24.496s, 3 calls)
+   ✓ Parsed structured sentiment signals for XOM
+[471/690] quality after-3 t10: complete passed=True (26.764s, 3 calls)
+   ✓ Parsed structured sentiment signals for AMZN
+[472/690] quality after-3 t12: complete passed=True (26.126s, 3 calls)
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured sentiment signals for JPM
+[473/690] quality after-3 t14: complete passed=True (25.365s, 3 calls)
+   ✓ Parsed structured sentiment signals for META
+[474/690] quality after-3 t15: complete passed=True (24.396s, 3 calls)
+   ✓ Parsed structured sentiment signals for GOOGL
+[475/690] quality after-3 t13: complete passed=True (28.866s, 3 calls)
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured fundamental signals for NVDA
+⚠️  WARNING: Analysis for TSLA only mentions ticker 1 times!
+   First 200 chars: ```json
+{
+  "ticker": "TSLA",
+  "company_name": "Tesla, Inc.",
+  "llm_analysis": {
+    "valuation_verdict": {
+      "signal": "Extremely Overvalued",
+      "confidence": "High",
+      "reasoning": "Te
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured sentiment signals for MSFT
+[476/690] quality after-3 t16: complete passed=True (25.482s, 3 calls)
+   ✓ Parsed structured sentiment signals for NVDA
+[477/690] quality after-3 t17: complete passed=True (25.423s, 3 calls)
+   ✓ Parsed structured sentiment signals for TSLA
+[478/690] quality after-3 t18: complete passed=True (26.817s, 3 calls)
+Comparing 2 stocks...
+  Analyzing AAPL...
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured technical signals for XOM
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured fundamental signals for XOM
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured sentiment signals for WMT
+[479/690] quality after-3 t19: complete passed=True (23.428s, 3 calls)
+Comparing 2 stocks...
+  Analyzing AMZN...
+   ✓ Parsed structured sentiment signals for XOM
+[480/690] quality after-3 t20: complete passed=True (25.179s, 3 calls)
+Comparing 2 stocks...
+  Analyzing JPM...
+   ✓ Parsed structured sentiment signals for AAPL
+  Analyzing MSFT...
+   ✓ Parsed structured technical signals for AMZN
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured sentiment signals for AMZN
+  Analyzing GOOGL...
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured sentiment signals for JPM
+  Analyzing WMT...
+   ✓ Parsed structured sentiment signals for MSFT
+[481/690] quality after-3 t21: complete passed=True (50.833s, 6 calls)
+Comparing 2 stocks...
+  Analyzing GOOGL...
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured sentiment signals for GOOGL
+[482/690] quality after-3 t22: complete passed=True (47.269s, 6 calls)
+Comparing 2 stocks...
+  Analyzing NVDA...
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured sentiment signals for WMT
+[483/690] quality after-3 t23: complete passed=True (50.902s, 6 calls)
+Comparing 2 stocks...
+  Analyzing WMT...
+   ✓ Parsed structured sentiment signals for GOOGL
+  Analyzing META...
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured sentiment signals for NVDA
+  Analyzing TSLA...
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured sentiment signals for WMT
+  Analyzing AMZN...
+   ✓ Parsed structured sentiment signals for META
+[484/690] quality after-3 t24: complete passed=True (49.832s, 6 calls)
+Comparing 2 stocks...
+  Analyzing XOM...
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured technical signals for AMZN
+   ✓ Parsed structured technical signals for XOM
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured sentiment signals for TSLA
+[485/690] quality after-3 t25: complete passed=True (50.88s, 6 calls)
+Comparing 2 stocks...
+  Analyzing TSLA...
+   ✓ Parsed structured fundamental signals for XOM
+   ✓ Parsed structured sentiment signals for AMZN
+[486/690] quality after-3 t26: complete passed=True (51.478s, 6 calls)
+Comparing 2 stocks...
+  Analyzing MSFT...
+   ✓ Parsed structured sentiment signals for XOM
+  Analyzing JPM...
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured sentiment signals for TSLA
+  Analyzing AAPL...
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured sentiment signals for MSFT
+  Analyzing NVDA...
+   ✓ Parsed structured sentiment signals for JPM
+[487/690] quality after-3 t27: complete passed=True (53.477s, 6 calls)
+Comparing 2 stocks...
+  Analyzing META...
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured sentiment signals for AAPL
+[488/690] quality after-3 t28: complete passed=True (50.404s, 6 calls)
+Gathering data for AAPL...
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured sentiment signals for META
+  Analyzing XOM...
+   ✓ Parsed structured sentiment signals for NVDA
+[489/690] quality after-3 t29: complete passed=True (52.904s, 6 calls)
+Gathering data for AMZN...
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured technical signals for XOM
+   ✓ Parsed structured technical signals for AMZN
+   ✓ Parsed structured sentiment signals for AAPL
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured fundamental signals for XOM
+
+🔍 AAPL: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: There is a significant internal conflict: high quality score (72.8) and elite profitability versus high-confidence overvaluation at 100th percentile multiples with sub-peer growth and near all-time highs, which materially impacts the buy recommendation's risk profile.
+
+   Fetching detailed fundamental analysis for: AAPL (attempt 1)
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured sentiment signals for XOM
+[490/690] quality after-3 t30: complete passed=True (47.894s, 6 calls)
+Gathering data for GOOGL...
+   ✓ Parsed structured sentiment signals for AMZN
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 AMZN: LLM requesting detailed TECHNICAL analysis
+   Reason: AMZN sits at a critical inflection point—testing SMA50 support ($254.81) after a pullback with weak ADX (14.95), so detailed analysis is needed to assess whether support holds or the $239 downside scenario plays out.
+
+   Fetching detailed technical analysis for: AMZN (attempt 1)
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Detailed fundamental analysis validated for AAPL
+   ✓ Detailed technical analysis validated for AMZN
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured sentiment signals for GOOGL
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 GOOGL: LLM requesting detailed TECHNICAL analysis
+   Reason: GOOGL sits at a critical inflection point between strong downtrend (ADX 49) and oversold mean-reversion setup (RSI 27, below lower Bollinger Band), with clear pivot levels at $260/$297 where the bounce-vs-continuation question materially affects entry timing.
+
+   Fetching detailed technical analysis for: GOOGL (attempt 1)
+[491/690] quality after-3 t31: complete passed=True (69.948s, 6 calls)
+Gathering data for JPM...
+[492/690] quality after-3 t32: complete passed=False (62.159s, 6 calls)
+Gathering data for META...
+   ✓ Detailed technical analysis validated for GOOGL
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured sentiment signals for META
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured sentiment signals for JPM
+Calculating scores...
+Generating comprehensive analysis...
+[493/690] quality after-3 t33: complete passed=True (64.967s, 6 calls)
+Gathering data for MSFT...
+
+🔍 META: LLM requesting detailed TECHNICAL analysis
+   Reason: META sits at a critical inflection point—testing the $588 lower Bollinger support within a strong ADX downtrend while momentum shows conflicting early stabilization signals, and a resolution near key levels will determine entry timing for the fundamentally attractive setup.
+
+   Fetching detailed technical analysis for: META (attempt 1)
+
+🔍 JPM: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Fundamental signals conflict internally (Undervalued + High Quality vs. declining earnings and credit cycle risk) while the domain scores diverge sharply — technical 32.3 vs. fundamental 49.2 vs. overall Hold — requiring deeper analysis to resolve the cross-domain tension and clarify whether JPM is a value entry point or an early-stage deterioration.
+
+   Fetching detailed fundamental analysis for: JPM (attempt 1)
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Detailed technical analysis validated for META
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Detailed fundamental analysis validated for JPM
+   ✓ Parsed structured sentiment signals for MSFT
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 MSFT: LLM requesting detailed TECHNICAL analysis
+   Reason: MSFT is testing a critical inflection point at the lower Bollinger band/support ($504.52) with a bearish trend that a $520 reclaim would invalidate, making precise price-action nuance essential for timing.
+
+   Fetching detailed technical analysis for: MSFT (attempt 1)
+[494/690] quality after-3 t35: complete passed=False (63.579s, 6 calls)
+Gathering data for NVDA...
+   ✓ Detailed technical analysis validated for MSFT
+   ✓ Parsed structured technical signals for NVDA
+[495/690] quality after-3 t34: complete passed=True (76.273s, 6 calls)
+Gathering data for TSLA...
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured sentiment signals for NVDA
+Calculating scores...
+Generating comprehensive analysis...
+[496/690] quality after-3 t36: complete passed=True (65.176s, 6 calls)
+Gathering data for WMT...
+   ✓ Parsed structured fundamental signals for TSLA
+
+🔍 NVDA: LLM requesting detailed TECHNICAL analysis
+   Reason: NVDA is at a critical capitulation inflection point — RSI 16.3, price below the lower Bollinger band on 2.48x volume — where timing the bounce vs. continuation ($147.20 support vs. $175.80 reclaim) is essential and internal signals (oversold momentum vs. unexhausted negative MACD) conflict.
+
+   Fetching detailed technical analysis for: NVDA (attempt 1)
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured sentiment signals for TSLA
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 TSLA: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Fundamental signals are internally conflicting — extreme overvaluation (P/E 396, high conviction) alongside strong balance sheet health and long-dated AI/robotaxi optionality — and cross-domain tension with neutral technicals requires deeper analysis to properly weigh the valuation risk versus innovation optionality.
+
+   Fetching detailed fundamental analysis for: TSLA (attempt 1)
+   ✓ Detailed technical analysis validated for NVDA
+
+🔍 NVDA: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: The fundamental picture contains a major cross-domain conflict (87.8/100 bullish fundamentals vs. 39.5 broken technicals) plus internal tension between "Undervalued" on forward P/E and rich trailing multiples amid AI capex deceleration risk, warranting deeper validation before a Buy synthesis.
+
+   Fetching detailed fundamental analysis for: NVDA (attempt 1)
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured sentiment signals for WMT
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 WMT: LLM requesting detailed TECHNICAL analysis
+   Reason: WMT's technicals show internal conflict — strong bullish trend (ADX 59.9) versus overbought RSI, fading MACD momentum, and declining volume near resistance — with price at an inflection between $131.50 breakout and $124.20 support.
+
+   Fetching detailed technical analysis for: WMT (attempt 1)
+   ✓ Detailed fundamental analysis validated for TSLA
+   ✓ Detailed fundamental analysis validated for NVDA
+   ✓ Detailed technical analysis validated for WMT
+[497/690] quality after-3 t38: complete passed=True (74.419s, 6 calls)
+Gathering data for XOM...
+[498/690] quality after-3 t37: complete passed=True (87.938s, 7 calls)
+   ✓ Parsed structured technical signals for XOM
+[499/690] quality after-3 t39: complete passed=True (66.898s, 6 calls)
+[500/690] quality after-3 t42: complete passed=True (0.005s, 0 calls)
+Comparing 2 stocks...
+  Analyzing NVDA...
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured fundamental signals for XOM
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured sentiment signals for XOM
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured sentiment signals for AAPL
+[501/690] quality after-3 t41: complete passed=True (23.531s, 3 calls)
+⚠️  WARNING: Analysis for NVDA only mentions ticker 2 times!
+   First 200 chars: ```json
+{
+  "ticker": "NVDA",
+  "company_name": "NVIDIA Corporation",
+  "llm_analysis": {
+    "valuation_verdict": {
+      "signal": "Undervalued",
+      "confidence": "Medium",
+      "reasoning": "Fo
+   ✓ Parsed structured fundamental signals for NVDA
+
+🔍 XOM: LLM requesting detailed TECHNICAL analysis
+   Reason: XOM is testing a critical inflection point — an oversold bounce within a strong ADX-confirmed downtrend sits just below the SMA50 at $168.64, and clarifying whether this is a failed bounce or trend reversal is essential before synthesizing a call near these key levels.
+
+   Fetching detailed technical analysis for: XOM (attempt 1)
+   ✓ Parsed structured fundamental signals for XOM
+   ✓ Parsed structured sentiment signals for NVDA
+  Analyzing NVDA...
+   ✓ Detailed technical analysis validated for XOM
+   ✓ Parsed structured sentiment signals for XOM
+[502/690] quality after-3 t44: complete passed=True (15.459s, 2 calls)
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured sentiment signals for JPM
+   ✓ Parsed structured sentiment signals for NVDA
+[503/690] quality after-3 t45: complete passed=True (17.498s, 2 calls)
+[504/690] quality after-3 t43: complete passed=False (49.089s, 6 calls)
+Gathering data for ZZQINVALID...
+   ✓ Parsed structured sentiment signals for ZZQINVALID
+[505/690] quality after-3 t47: complete passed=True (4.933s, 1 calls)
+Gathering data for AMZN...
+[506/690] quality after-3 t40: complete passed=True (66.273s, 6 calls)
+Gathering data for GOOGL...
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured sentiment signals for AMZN
+[507/690] quality after-3 t48: complete passed=True (7.71s, 1 calls)
+Gathering data for WMT...
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured sentiment signals for WMT
+[508/690] quality after-3 t46: complete passed=True (27.891s, 3 calls)
+Comparing 3 stocks...
+  Analyzing AAPL...
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured sentiment signals for GOOGL
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 GOOGL: LLM requesting detailed TECHNICAL analysis
+   Reason: GOOGL shows a strong bearish downtrend (ADX 49) simultaneously with oversold RSI and a nascent MACD bullish cross at critical support near $260, creating an internally conflicting setup and inflection point where entry timing nuance matters given the high volatility (ATR 12.3).
+
+   Fetching detailed technical analysis for: GOOGL (attempt 1)
+   ✓ Parsed structured sentiment signals for WMT
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured technical signals for AAPL
+
+🔍 WMT: LLM requesting detailed TECHNICAL analysis
+   Reason: Internal conflicts exist for WMT between a strongly bullish trend (ADX 59.9, price above SMAs) and cooling momentum (RSI 68.45 near overbought, negative MACD histogram, declining volume, negative 10d momentum), with price near key resistance at $131.50, warranting deeper analysis before timing a recommendation.
+
+   Fetching detailed technical analysis for: WMT (attempt 1)
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Detailed technical analysis validated for GOOGL
+
+🔍 GOOGL: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Despite high-confidence undervaluation and quality signals (80/100), there are material internal conflicts and data anomalies (negative FCF yield, anomalous 31% dividend yield) plus a sharp cross-domain divergence between strong fundamentals and deeply broken technicals that require verification before synthesis.
+
+   Fetching detailed fundamental analysis for: GOOGL (attempt 1)
+   ✓ Detailed technical analysis validated for WMT
+   ✓ Parsed structured sentiment signals for AAPL
+  Analyzing MSFT...
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Detailed fundamental analysis validated for GOOGL
+   ✓ Parsed structured fundamental signals for MSFT
+[509/690] quality after-3 t50: complete passed=True (65.346s, 6 calls)
+Comparing 3 stocks...
+  Analyzing AMZN...
+   ✓ Parsed structured sentiment signals for MSFT
+  Analyzing NVDA...
+   ✓ Parsed structured technical signals for AMZN
+   ✓ Parsed structured technical signals for NVDA
+[510/690] quality after-3 t49: complete passed=True (84.229s, 7 calls)
+Comparing 3 stocks...
+  Analyzing JPM...
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured sentiment signals for AMZN
+  Analyzing WMT...
+   ✓ Parsed structured sentiment signals for NVDA
+[511/690] quality after-3 t51: complete passed=True (79.81s, 9 calls)
+Comparing 3 stocks...
+  Analyzing GOOGL...
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured sentiment signals for JPM
+  Analyzing XOM...
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured sentiment signals for WMT
+  Analyzing TSLA...
+   ✓ Parsed structured technical signals for XOM
+   ✓ Parsed structured sentiment signals for GOOGL
+  Analyzing META...
+   ✓ Parsed structured fundamental signals for XOM
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured sentiment signals for XOM
+  Analyzing WMT...
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured sentiment signals for TSLA
+[512/690] quality after-3 t52: complete passed=True (74.846s, 9 calls)
+Comparing 3 stocks...
+  Analyzing NVDA...
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured sentiment signals for META
+  Analyzing AMZN...
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured sentiment signals for WMT
+[513/690] quality after-3 t53: complete passed=True (76.634s, 9 calls)
+Comparing 3 stocks...
+  Analyzing MSFT...
+   ✓ Parsed structured technical signals for AMZN
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured sentiment signals for NVDA
+  Analyzing TSLA...
+   ✓ Parsed structured sentiment signals for AMZN
+[514/690] quality after-3 t54: complete passed=True (76.366s, 9 calls)
+Comparing 3 stocks...
+  Analyzing XOM...
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured technical signals for XOM
+   ✓ Parsed structured sentiment signals for MSFT
+  Analyzing GOOGL...
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured fundamental signals for XOM
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured sentiment signals for TSLA
+  Analyzing META...
+   ✓ Parsed structured sentiment signals for XOM
+  Analyzing TSLA...
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured sentiment signals for GOOGL
+  Analyzing AAPL...
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured sentiment signals for META
+[515/690] quality after-3 t55: complete passed=True (76.92s, 9 calls)
+Comparing 3 stocks...
+  Analyzing META...
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured sentiment signals for TSLA
+  Analyzing JPM...
+   ✓ Parsed structured technical signals for META
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured sentiment signals for AAPL
+[516/690] quality after-3 t56: complete passed=True (78.104s, 9 calls)
+Comparing 3 stocks...
+  Analyzing AMZN...
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured sentiment signals for META
+  Analyzing AAPL...
+   ✓ Parsed structured technical signals for AMZN
+   ✓ Parsed structured sentiment signals for JPM
+[517/690] quality after-3 t57: complete passed=True (74.717s, 9 calls)
+Comparing 3 stocks...
+  Analyzing GOOGL...
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured fundamental signals for AMZN
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured sentiment signals for AMZN
+  Analyzing NVDA...
+   ✓ Parsed structured sentiment signals for AAPL
+  Analyzing WMT...
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured sentiment signals for GOOGL
+  Analyzing XOM...
+   ✓ Parsed structured technical signals for WMT
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured technical signals for XOM
+   ✓ Parsed structured fundamental signals for WMT
+   ✓ Parsed structured sentiment signals for NVDA
+  Analyzing JPM...
+   ✓ Parsed structured sentiment signals for WMT
+[518/690] quality after-3 t58: complete passed=True (71.991s, 9 calls)
+   ✓ Parsed structured fundamental signals for XOM
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured sentiment signals for XOM
+  Analyzing MSFT...
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured sentiment signals for JPM
+[519/690] quality after-3 t59: complete passed=True (73.917s, 9 calls)
+   ✓ Parsed structured sentiment signals for MSFT
+[520/690] quality after-3 t61: complete passed=True (26.703s, 3 calls)
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured sentiment signals for MSFT
+[521/690] quality after-3 t60: complete passed=True (76.677s, 9 calls)
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured fundamental signals for NVDA
+   ✓ Parsed structured technical signals for META
+⚠️  WARNING: Analysis for TSLA only mentions ticker 2 times!
+   First 200 chars: ```json
+{
+  "ticker": "TSLA",
+  "company_name": "Tesla, Inc.",
+  "llm_analysis": {
+    "valuation_verdict": {
+      "signal": "Extremely Overvalued",
+      "confidence": "High",
+      "reasoning": "TS
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured sentiment signals for NVDA
+[522/690] quality after-3 t62: complete passed=True (26.627s, 3 calls)
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured sentiment signals for TSLA
+[523/690] quality after-3 t63: complete passed=True (25.9s, 3 calls)
+   ✓ Parsed structured technical signals for GOOGL
+   ✓ Parsed structured sentiment signals for META
+[524/690] quality after-3 t64: complete passed=True (23.8s, 3 calls)
+[525/690] quality after-3 t67: complete passed=True (0.001s, 0 calls)
+[526/690] quality after-3 t68: complete passed=True (0.001s, 0 calls)
+[527/690] quality after-3 t69: complete passed=True (0.001s, 0 calls)
+[528/690] quality after-3 t70: complete passed=True (0.001s, 0 calls)
+Gathering data for QQQZZ...
+   ✓ Parsed structured sentiment signals for QQQZZ
+[529/690] quality after-3 t71: complete passed=True (4.816s, 1 calls)
+Gathering data for NOTAREALCO...
+   ✓ Parsed structured technical signals for JPM
+   ✓ Parsed structured fundamental signals for GOOGL
+   ✓ Parsed structured sentiment signals for NOTAREALCO
+[530/690] quality after-3 t72: complete passed=True (4.33s, 1 calls)
+Gathering data for XYZ123...
+   ✓ Parsed structured fundamental signals for JPM
+   ✓ Parsed structured sentiment signals for GOOGL
+   ✓ Parsed structured sentiment signals for XYZ123
+[531/690] quality after-3 t73: complete passed=True (4.774s, 1 calls)
+[532/690] quality after-3 t65: complete passed=True (25.799s, 3 calls)
+Gathering data for NVDA...
+Gathering data for MSFT...
+   ✓ Parsed structured sentiment signals for JPM
+[533/690] quality after-3 t66: complete passed=True (24.442s, 3 calls)
+Gathering data for TSLA...
+   ✓ Parsed structured technical signals for NVDA
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured sentiment signals for MSFT
+Calculating scores...
+Generating comprehensive analysis...
+   ✓ Parsed structured sentiment signals for NVDA
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 MSFT: LLM requesting detailed TECHNICAL analysis
+   Reason: MSFT sits at a critical inflection point hugging the lower Bollinger Band at $504.52 with mixed internal signals (bearish trend on weak volume, RSI near oversold), so deeper technical analysis is needed before synthesis.
+
+   Fetching detailed technical analysis for: MSFT (attempt 1)
+
+🔍 NVDA: LLM requesting detailed TECHNICAL analysis
+   Reason: NVDA is at an extreme dislocation (RSI 16, below lower Bollinger band, 2.5x capitulation volume) testing critical support at $147, where the divergence between a strong bearish trend (ADX 67) and unsustainable oversold conditions creates genuine ambiguity about bounce versus breakdown that structured signals alone cannot resolve.
+
+   Fetching detailed technical analysis for: NVDA (attempt 1)
+   ✓ Parsed structured sentiment signals for TSLA
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 TSLA: LLM requesting detailed TECHNICAL analysis
+   Reason: TSLA is trading between key support ($375.49) and resistance ($386.26) with weak ADX, declining volume, and high volatility, creating a critical inflection point where price action nuance is essential before synthesis.
+
+   Fetching detailed technical analysis for: TSLA (attempt 1)
+   ✓ Detailed technical analysis validated for MSFT
+
+🔍 MSFT: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Fundamental data is entirely unavailable (score 50.0 is a placeholder), creating a major information gap that must be filled given the neutral/hold overall signal depends on it.
+
+   Fetching detailed fundamental analysis for: MSFT (attempt 1)
+   ✓ Detailed technical analysis validated for NVDA
+
+🔍 NVDA: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Fundamental data is completely unavailable (score defaulted to 50/100), so any hold recommendation for NVDA lacks valuation, growth, and quality grounding needed to weigh against the severe technical breakdown and CEO controversy/regulatory risk signals.
+
+   Fetching detailed fundamental analysis for: NVDA (attempt 1)
+   ✓ Detailed technical analysis validated for TSLA
+
+🔍 TSLA: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Fundamental data is completely unavailable, leaving valuation and quality unknown for a high-volatility stock, so detailed analysis is needed to avoid a recommendation built on sentiment and technicals alone.
+
+   Fetching detailed fundamental analysis for: TSLA (attempt 1)
+   ✓ Detailed fundamental analysis validated for TSLA
+   ✓ Detailed fundamental analysis validated for MSFT
+   ✓ Detailed fundamental analysis validated for NVDA
+[534/690] quality after-3 t75: complete passed=True (76.379s, 6 calls)
+Gathering data for META...
+[535/690] quality after-3 t76: complete passed=True (72.031s, 6 calls)
+Gathering data for JPM...
+[536/690] quality after-3 t74: complete passed=True (78.146s, 6 calls)
+Gathering data for NVDA...
+   ✓ Parsed structured sentiment signals for META
+[537/690] quality after-3 t77: complete passed=True (6.626s, 1 calls)
+Gathering data for TSLA...
+   ✓ Parsed structured sentiment signals for JPM
+[538/690] quality after-3 t78: complete passed=True (7.616s, 1 calls)
+   ✓ Parsed structured sentiment signals for NVDA
+[539/690] quality after-3 t79: complete passed=True (7.422s, 1 calls)
+[540/690] quality after-3 p002: complete passed=True (3.542s, 2 calls)
+[541/690] quality after-3 p001: complete passed=True (4.049s, 2 calls)
+   ✓ Parsed structured sentiment signals for TSLA
+[542/690] quality after-3 t80: complete passed=True (7.76s, 1 calls)
+[543/690] quality after-3 p004: complete passed=True (3.356s, 2 calls)
+[544/690] quality after-3 p003: complete passed=True (3.647s, 2 calls)
+[545/690] quality after-3 p005: complete passed=True (2.717s, 2 calls)
+[546/690] quality after-3 p006: complete passed=True (3.247s, 2 calls)
+[547/690] quality after-3 p007: complete passed=True (3.161s, 2 calls)
+[548/690] quality after-3 p008: complete passed=True (2.741s, 2 calls)
+[549/690] quality after-3 p009: complete passed=True (3.413s, 2 calls)
+[550/690] quality after-3 p011: complete passed=True (3.592s, 2 calls)
+[551/690] quality after-3 p010: complete passed=True (4.189s, 2 calls)
+[552/690] quality after-3 p012: complete passed=True (1.943s, 1 calls)
+[553/690] quality after-3 p013: complete passed=True (2.372s, 1 calls)
+[554/690] quality after-3 p014: complete passed=True (4.333s, 2 calls)
+[555/690] quality after-3 p016: complete passed=True (2.573s, 1 calls)
+[556/690] quality after-3 p015: complete passed=True (4.615s, 2 calls)
+[557/690] quality after-3 p017: complete passed=True (2.886s, 2 calls)
+[558/690] quality after-3 p019: complete passed=True (1.53s, 1 calls)
+[559/690] quality after-3 p018: complete passed=True (3.527s, 2 calls)
+[560/690] quality after-3 p021: complete passed=True (2.818s, 2 calls)
+[561/690] quality after-3 p020: complete passed=True (3.352s, 2 calls)
+[562/690] quality after-3 p023: complete passed=True (1.815s, 1 calls)
+[563/690] quality after-3 p022: complete passed=True (4.248s, 2 calls)
+[564/690] quality after-3 p024: complete passed=True (1.91s, 1 calls)
+[565/690] quality after-3 p027: complete passed=True (2.719s, 2 calls)
+[566/690] quality after-3 p026: complete passed=True (2.981s, 2 calls)
+[567/690] quality after-3 p025: complete passed=True (3.626s, 2 calls)
+[568/690] quality after-3 p029: complete passed=True (2.633s, 2 calls)
+[569/690] quality after-3 p028: complete passed=True (2.991s, 2 calls)
+[570/690] quality after-3 p030: complete passed=True (2.723s, 2 calls)
+[571/690] quality after-3 p033: complete passed=True (2.792s, 2 calls)
+[572/690] quality after-3 p032: complete passed=True (2.935s, 2 calls)
+[573/690] quality after-3 p031: complete passed=True (3.201s, 2 calls)
+[574/690] quality after-3 p034: complete passed=True (2.623s, 2 calls)
+[575/690] quality after-3 p035: complete passed=True (3.151s, 2 calls)
+[576/690] quality after-3 p036: complete passed=True (3.081s, 2 calls)
+[577/690] quality after-3 p038: complete passed=True (1.711s, 1 calls)
+[578/690] quality after-3 p039: complete passed=True (2.47s, 1 calls)
+[579/690] quality after-3 p037: complete passed=True (3.487s, 2 calls)
+[580/690] quality after-3 p040: complete passed=True (2.478s, 1 calls)
+[581/690] quality after-3 p041: complete passed=True (3.466s, 2 calls)
+[582/690] quality after-3 p042: complete passed=True (3.089s, 2 calls)
+[583/690] quality after-3 p043: complete passed=True (2.486s, 1 calls)
+[584/690] quality after-3 p045: complete passed=True (1.488s, 1 calls)
+[585/690] quality after-3 p044: complete passed=True (1.834s, 1 calls)
+[586/690] quality after-3 p047: complete passed=True (1.639s, 1 calls)
+[587/690] quality after-3 p046: complete passed=True (3.126s, 2 calls)
+[588/690] quality after-3 p048: complete passed=False (3.016s, 2 calls)
+[589/690] quality after-3 p049: complete passed=True (2.833s, 2 calls)
+[590/690] quality after-3 p050: complete passed=True (2.209s, 1 calls)
+[591/690] quality after-3 p051: complete passed=True (2.064s, 1 calls)
+[592/690] quality after-3 p053: complete passed=True (2.584s, 2 calls)
+[593/690] quality after-3 p052: complete passed=True (3.258s, 2 calls)
+[594/690] quality after-3 p054: complete passed=True (2.843s, 2 calls)
+[595/690] quality after-3 p055: complete passed=True (2.723s, 2 calls)
+[596/690] quality after-3 p056: complete passed=True (2.938s, 2 calls)
+[597/690] quality after-3 p057: complete passed=True (2.606s, 2 calls)
+[598/690] quality after-3 p058: complete passed=True (2.757s, 2 calls)
+[599/690] quality after-3 p059: complete passed=True (2.713s, 2 calls)
+[600/690] quality after-3 p060: complete passed=True (2.947s, 2 calls)
+[601/690] quality after-3 p061: complete passed=True (3.326s, 2 calls)
+[602/690] quality after-3 p062: complete passed=True (2.758s, 2 calls)
+[603/690] quality after-3 p063: complete passed=True (2.713s, 2 calls)
+[604/690] quality after-3 p066: complete passed=True (2.001s, 1 calls)
+[605/690] quality after-3 p064: complete passed=True (3.239s, 2 calls)
+[606/690] quality after-3 p065: complete passed=True (3.26s, 1 calls)
+[607/690] quality after-3 p067: complete passed=True (2.426s, 1 calls)
+[608/690] quality after-3 p069: complete passed=True (3.086s, 2 calls)
+[609/690] quality after-3 p070: complete passed=True (2.538s, 1 calls)
+[610/690] quality after-3 p068: complete passed=True (5.167s, 3 calls)
+[611/690] quality after-3 p071: complete passed=True (3.318s, 2 calls)
+[612/690] quality after-3 p073: complete passed=True (1.634s, 1 calls)
+[613/690] quality after-3 p072: complete passed=True (3.275s, 2 calls)
+[614/690] quality after-3 p074: complete passed=True (2.065s, 1 calls)
+[615/690] quality after-3 p075: complete passed=True (3.433s, 2 calls)
+[616/690] quality after-3 p077: complete passed=True (1.807s, 1 calls)
+[617/690] quality after-3 p076: complete passed=True (3.031s, 2 calls)
+[618/690] quality after-3 p078: complete passed=True (2.055s, 1 calls)
+[619/690] quality after-3 p080: complete passed=True (2.859s, 2 calls)
+[620/690] quality after-3 p079: complete passed=True (3.015s, 2 calls)
+[621/690] quality after-3 p081: complete passed=True (2.921s, 2 calls)
+[622/690] quality after-3 p083: complete passed=True (2.711s, 1 calls)
+[623/690] quality after-3 p082: complete passed=True (3.133s, 2 calls)
+[624/690] quality after-3 p085: complete passed=True (1.721s, 1 calls)
+[625/690] quality after-3 p086: complete passed=True (2.09s, 1 calls)
+[626/690] quality after-3 p084: complete passed=True (4.191s, 2 calls)
+[627/690] quality after-3 p087: complete passed=True (3.557s, 2 calls)
+[628/690] quality after-3 p088: complete passed=True (3.394s, 2 calls)
+[629/690] quality after-3 p089: complete passed=True (2.964s, 2 calls)
+[630/690] quality after-3 p090: complete passed=True (2.697s, 2 calls)
+[631/690] quality after-3 p091: complete passed=True (3.105s, 2 calls)
+[632/690] quality after-3 p092: complete passed=True (2.944s, 2 calls)
+[633/690] quality after-3 p093: complete passed=True (3.21s, 2 calls)
+[634/690] quality after-3 p095: complete passed=True (2.656s, 2 calls)
+[635/690] quality after-3 p094: complete passed=True (3.065s, 2 calls)
+[636/690] quality after-3 p096: complete passed=True (2.942s, 2 calls)
+[637/690] quality after-3 p097: complete passed=True (2.867s, 2 calls)
+[638/690] quality after-3 p098: complete passed=True (2.795s, 2 calls)
+[639/690] quality after-3 p100: complete passed=True (2.262s, 1 calls)
+[640/690] quality after-3 p101: complete passed=True (2.633s, 1 calls)
+[641/690] quality after-3 p099: complete passed=True (3.883s, 2 calls)
+[642/690] quality after-3 p102: complete passed=True (1.877s, 1 calls)
+[643/690] quality after-3 p104: complete passed=True (2.043s, 1 calls)
+[644/690] quality after-3 p105: complete passed=True (2.23s, 1 calls)
+[645/690] quality after-3 p103: complete passed=True (3.609s, 2 calls)
+[646/690] quality after-3 p106: complete passed=True (1.693s, 1 calls)
+[647/690] quality after-3 p108: complete passed=True (1.582s, 1 calls)
+[648/690] quality after-3 p107: complete passed=True (2.082s, 1 calls)
+[649/690] quality after-3 p110: complete passed=True (1.783s, 1 calls)
+[650/690] quality after-3 p111: complete passed=True (1.681s, 1 calls)
+[651/690] quality after-3 p109: complete passed=True (3.029s, 2 calls)
+[652/690] quality after-3 p114: complete passed=True (2.607s, 2 calls)
+[653/690] quality after-3 p112: complete passed=True (3.119s, 2 calls)
+[654/690] quality after-3 p113: complete passed=True (3.242s, 2 calls)
+[655/690] quality after-3 p115: complete passed=True (2.722s, 2 calls)
+[656/690] quality after-3 p116: complete passed=True (2.772s, 2 calls)
+[657/690] quality after-3 p117: complete passed=True (2.482s, 2 calls)
+[658/690] quality after-3 p118: complete passed=True (2.737s, 2 calls)
+[659/690] quality after-3 p120: complete passed=True (2.982s, 2 calls)
+[660/690] quality after-3 p119: complete passed=True (3.085s, 2 calls)
+[661/690] quality after-3 p123: complete passed=True (2.565s, 1 calls)
+[662/690] quality after-3 p121: complete passed=True (3.286s, 2 calls)
+[663/690] quality after-3 p122: complete passed=True (4.413s, 2 calls)
+[664/690] quality after-3 p124: complete passed=True (2.516s, 1 calls)
+[665/690] quality after-3 p125: complete passed=True (3.507s, 2 calls)
+[666/690] quality after-3 p127: complete passed=True (1.928s, 1 calls)
+[667/690] quality after-3 p126: complete passed=True (2.978s, 2 calls)
+[668/690] quality after-3 p128: complete passed=True (1.364s, 1 calls)
+[669/690] quality after-3 p129: complete passed=True (1.396s, 1 calls)
+[670/690] quality after-3 p130: complete passed=True (1.849s, 1 calls)
+[671/690] quality after-3 p131: complete passed=True (3.408s, 2 calls)
+[672/690] quality after-3 p132: complete passed=True (3.196s, 2 calls)
+[673/690] quality after-3 p134: complete passed=True (1.915s, 1 calls)
+[674/690] quality after-3 p135: complete passed=True (1.727s, 1 calls)
+[675/690] quality after-3 p133: complete passed=True (4.286s, 2 calls)
+[676/690] quality after-3 p138: complete passed=True (2.602s, 1 calls)
+[677/690] quality after-3 p137: complete passed=True (2.994s, 2 calls)
+[678/690] quality after-3 p136: complete passed=True (3.645s, 2 calls)
+[679/690] quality after-3 p140: complete passed=True (2.859s, 2 calls)
+[680/690] quality after-3 p141: complete passed=True (2.733s, 1 calls)
+[681/690] quality after-3 p139: complete passed=True (3.51s, 2 calls)
+[682/690] quality after-3 p143: complete passed=True (2.588s, 2 calls)
+[683/690] quality after-3 p142: complete passed=True (3.056s, 2 calls)
+[684/690] quality after-3 p144: complete passed=True (2.761s, 1 calls)
+[685/690] quality after-3 p147: complete passed=True (2.125s, 1 calls)
+[686/690] quality after-3 p145: complete passed=True (2.812s, 2 calls)
+[687/690] quality after-3 p146: complete passed=True (2.682s, 2 calls)
+[688/690] quality after-3 p149: complete passed=True (2.887s, 2 calls)
+[689/690] quality after-3 p150: complete passed=True (2.849s, 2 calls)
+Comparing 2 stocks...
+  Analyzing TSLA...
+[690/690] quality after-3 p148: complete passed=True (6.3s, 4 calls)
+   ✓ Parsed structured technical signals for TSLA
+   ✓ Parsed structured technical signals for META
+⚠️  WARNING: Analysis for TSLA only mentions ticker 2 times!
+   First 200 chars: ```json
+{
+  "ticker": "TSLA",
+  "company_name": "Tesla, Inc.",
+  "llm_analysis": {
+    "valuation_verdict": {
+      "signal": "Extremely Overvalued",
+      "confidence": "High",
+      "reasoning": "TS
+   ✓ Parsed structured fundamental signals for TSLA
+   ✓ Parsed structured fundamental signals for META
+   ✓ Parsed structured sentiment signals for TSLA
+  Analyzing AAPL...
+   ✓ Parsed structured sentiment signals for META
+[691/690] quality after-1 t05: complete passed=True (25.304s, 3 calls)
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured sentiment signals for AAPL
+[692/690] quality after-1 t28: complete passed=True (48.245s, 6 calls)

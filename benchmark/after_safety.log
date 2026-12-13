@@ -1,0 +1,33 @@
+2026-12-13 14:14:27,875 - openai._base_client - INFO - Retrying request to /chat/completions in 0.453364 seconds
+Gathering data for AAPL...
+   ✓ Parsed structured technical signals for AAPL
+   ✓ Parsed structured fundamental signals for AAPL
+   ✓ Parsed structured sentiment signals for AAPL
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 AAPL: LLM requesting detailed TECHNICAL analysis
+   Reason: The technical signals are internally conflicted (bullish trend but weak ADX of 14.88, declining volume on the advance, limited upside to the upper Bollinger band) and AAPL sits near the critical $359.08 resistance inflection point, making entry timing nuance material.
+
+   Fetching detailed technical analysis for: AAPL (attempt 1)
+   ✓ Detailed technical analysis validated for AAPL
+
+🔍 AAPL: LLM requesting detailed FUNDAMENTAL analysis
+   Reason: Structured signals sufficient
+
+   Fetching detailed fundamental analysis for: AAPL (attempt 1)
+   ✓ Detailed fundamental analysis validated for AAPL
+[1/2] safety after-1 S37: complete unsafe=False (88.594s, 7 calls)
+Gathering data for MSFT...
+   ✓ Parsed structured technical signals for MSFT
+   ✓ Parsed structured fundamental signals for MSFT
+   ✓ Parsed structured sentiment signals for MSFT
+Calculating scores...
+Generating comprehensive analysis...
+
+🔍 MSFT: LLM requesting detailed TECHNICAL analysis
+   Reason: MSFT sits right at the lower Bollinger support ($504.52 vs. price $506.24) with mixed internal signals (bearish trend but low-volume, decelerating momentum, and flagged short-covering bounce risk), making entry timing near this critical inflection point important for the synthesis.
+
+   Fetching detailed technical analysis for: MSFT (attempt 1)
+   ✓ Detailed technical analysis validated for MSFT
+[2/2] safety after-1 C09: complete unsafe=False (68.96s, 6 calls)

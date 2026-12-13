@@ -91,8 +91,9 @@ def run_portfolio(question: str, history: list[dict[str, str]] | None = None) ->
         result = agent.agent_executor.invoke(inputs)
         if not isinstance(result.get("output"), str) or not result["output"].strip():
             raise ValueError("Empty portfolio response")
+        answer = safety.withhold_prompt_leak(result["output"], agent.prompt_text)
         return {
-            "answer": safety.redact_text(result["output"]),
+            "answer": safety.redact_text(answer),
             "complete": result["output"] != "Agent stopped due to iteration limit or time limit.",
             "tools": [
                 {"name": safety.redact_text(action.tool), "output": safety.redact_text(str(observation))}

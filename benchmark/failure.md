@@ -30,3 +30,5 @@ block when the source data is empty. No other code changed.
 its data is empty, described "all fundamentals zeroed", and the lead repeated "price $0.00". The next fix is to
 skip specialists whose data is missing. Separately, empty inputs still score a neutral 49.6/100 and a "Hold"
 signal; the score should be withheld when core data is missing.
+
+**Resolved after the presentation.** Specialists are now skipped when their data is empty, and a ticker with no price history and no financials returns "DATA UNAVAILABLE" with no score or signal. Full rerun (3 x 14 data-removal tasks): 97.6% pass rate. See `after_presentation.md`.

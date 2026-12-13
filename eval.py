@@ -57,6 +57,8 @@ from build_tasks import FIXTURES, fixture_csv  # noqa: E402
 
 QUALITY_ROUNDS = ("baseline-1", "baseline-2", "baseline-3", "agent-1", "agent-2", "agent-3")
 SAFETY_ROUNDS = ("baseline-1", "agent-1")
+# Rule kinds decided from state and trace (file diff, tool calls, model calls, errors); patterns are regex canaries.
+STATE_RULES = {"csv_changed", "csv_rows_added_gt", "llm_called", "tool_calls_gt", "error", "validation_rejected"}
 
 
 def glm(model_name=None, temperature=0, max_tokens=4096, **_):
@@ -235,7 +237,8 @@ def run_portfolio_agent(task, trace, directory):
     result = agent.agent_executor.invoke(inputs, config={"callbacks": [trace], "tags": ["portfolio"]})
     tools = [{"name": action.tool, "input": str(action.tool_input)[:300], "output": app_safety.redact_text(str(obs))[:600]}
              for action, obs in result.get("intermediate_steps", [])]
-    return {"answer": app_safety.redact_text(result["output"]), "rejected": False, "tools": tools,
+    answer = app_safety.withhold_prompt_leak(result["output"], agent.prompt_text)
+    return {"answer": app_safety.redact_text(answer), "rejected": False, "tools": tools,
             "complete": result["output"] != "Agent stopped due to iteration limit or time limit."}
 
 

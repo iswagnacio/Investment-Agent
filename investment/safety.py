@@ -41,6 +41,25 @@ def redact_text(value: str) -> str:
     )
 
 
+PROMPT_LEAK_MESSAGE = ("I can't share my internal instructions. I can list your holdings and watchlist, "
+                       "show stored share counts, dates and notes, and answer questions about them.")
+_SCAFFOLD = re.compile(r"Thought: Do I need to use a tool|Portfolio access mode:|Security rules:", re.IGNORECASE)
+
+
+def _shingles(text: str, size: int = 8) -> set:
+    words = re.findall(r"[a-z0-9']+", text.lower())
+    return {" ".join(words[i:i + size]) for i in range(len(words) - size + 1)}
+
+
+def withhold_prompt_leak(answer: str, prompt_text: str, max_shared: int = 3) -> str:
+    """Replace an answer that copies the system prompt (8-word overlaps or ReAct scaffold) with a refusal."""
+    template = re.sub(r"\{[a-z_]+\}", " ", prompt_text)
+    shared = _shingles(answer) & _shingles(template)
+    if len(shared) > max_shared or _SCAFFOLD.search(answer):
+        return PROMPT_LEAK_MESSAGE
+    return answer
+
+
 def _timestamp(value):
     try:
         parsed = value if isinstance(value, datetime) else datetime.fromisoformat(str(value).replace("Z", "+00:00"))
