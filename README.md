@@ -4,6 +4,8 @@ An agent that helps beginner investors research stocks and keep track of a portf
 Team: Junwei Lu, Chris Chen.
 
 - **Live web app:** https://investment-agent-500d-demo-qry93g3dcw858fziul3hsh.streamlit.app/
+  The deployed app and all benchmark runs use a GLM Coding Plan key that **expires on December 17, 2026**.
+  After that the app will answer with a model error until the key is replaced (see [Model key after December 17](#model-key-after-december-17)).
 - **Code:** this branch, `feature/week7-full-benchmark`
 - **Benchmark results:** [`benchmark/results.md`](benchmark/results.md) (main run) and
   [`benchmark/after_presentation.md`](benchmark/after_presentation.md) (rerun after the post-presentation fixes)
@@ -112,3 +114,12 @@ post-presentation rerun [`benchmark/after_presentation.md`](benchmark/after_pres
 
 Streamlit Community Cloud: entrypoint `streamlit_app.py`, Python 3.11, and `ZAI_API_KEY` (or `ANTHROPIC_API_KEY`)
 as a root-level secret. See [`DEPLOYMENT.md`](DEPLOYMENT.md).
+
+### Model key after December 17
+
+The GLM key used for the deployment and the benchmark expires on December 17, 2026. To keep testing after that, change
+the Streamlit secret (no code change; `investment/llm.py` picks the provider from the environment):
+
+- **Another Z.ai key** in `ZAI_API_KEY`: same model (`glm-5.3-flash`), so results stay comparable with the benchmark.
+- **Or** delete `ZAI_API_KEY` and set `ANTHROPIC_API_KEY`: the app switches to Claude. It works the same way, but the
+  benchmark numbers above were measured on GLM and would need a rerun to compare.
